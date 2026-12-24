@@ -1,0 +1,3002 @@
+[
+  {
+    "file": "betawi 1 sederhana orange hijau biru merah putih.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.7,
+    "warna_asli": 5,
+    "warna_tebak": 8,
+    "warna_tanpa_dasar": 8,
+    "catatan": "orange, merah, hijau, putih, biru"
+  },
+  {
+    "file": "betawi 2 sederhana kuning biru merah putih.jpeg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.9,
+    "warna_asli": 4,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": "kuning, merah, putih, biru"
+  },
+  {
+    "file": "betawi 3 sederhana biru_muda ung_tua putih.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 55.0,
+    "warna_asli": 3,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": "biru_muda, ung_tua, putih"
+  },
+  {
+    "file": "betawi 4 sederhana kuning merah hitam putih.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.6,
+    "warna_asli": 4,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": "kuning, merah, putih, hitam"
+  },
+  {
+    "file": "betawi 5 sedang orange merah putih hitam.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.4,
+    "warna_asli": 4,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": "orange, merah, putih, hitam"
+  },
+  {
+    "file": "betawi 6 sedang orange jingga kuning hijau biru putih biru_tua.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.9,
+    "warna_asli": 7,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": "biru_tua, kuning, orange, jingga, hijau, putih, biru"
+  },
+  {
+    "file": "betawi 7 sederhana kuning merah biru_muda Biru_tua putih.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 49.6,
+    "warna_asli": 5,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": "biru_muda, biru_tua, kuning, merah, putih"
+  },
+  {
+    "file": "betawi 8 sedang hitam merah putih.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.7,
+    "warna_asli": 3,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": "merah, putih, hitam"
+  },
+  {
+    "file": "betawi 9 sederhana biru_muda hitam putih Biru_tua cokelat.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 57.2,
+    "warna_asli": 5,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": "biru_muda, biru_tua, cokelat, putih, hitam"
+  },
+  {
+    "file": "betawi 10 sedang hitam kuning merah putih cokelay orange.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.3,
+    "warna_asli": 6,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": "cokelay, kuning, orange, merah, putih, hitam"
+  },
+  {
+    "file": "betawi 11 sedang hitam merah kuning pink putih.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 35.2,
+    "warna_asli": 5,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": "kuning, merah, putih, hitam, pink"
+  },
+  {
+    "file": "betawi 12 sedang merah kuning putih.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 41.8,
+    "warna_asli": 3,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": "kuning, merah, putih"
+  },
+  {
+    "file": "betawi 13 sederhana biru)muda hitam kuning putih.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 49.1,
+    "warna_asli": 4,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": "biru)muda, kuning, putih, hitam"
+  },
+  {
+    "file": "betawi 14 sedang hitam putih biru kuning.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 59.9,
+    "warna_asli": 4,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": "kuning, putih, hitam, biru"
+  },
+  {
+    "file": "betawi 15 sedang bitu_tua orange hijau putih.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.6,
+    "warna_asli": 4,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": "bitu_tua, orange, hijau, putih"
+  },
+  {
+    "file": "bokor_kencono 1 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.7,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 2 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.0,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 3 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 75.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.7,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 7 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.5,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 8 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 9 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.8,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 10 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.9,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 11 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.2,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 12 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.7,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 13 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.6,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 14 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.6,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "bokor_kencono 15 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.8,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 1 sedang.png",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 41.5,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 2 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 44.7,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 3 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.9,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 4 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.7,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 5 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 46.3,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 6 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 53.2,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 7 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 48.0,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 8 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 9 sedang.png",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 50.7,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 10 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 51.5,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 11 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.9,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 12 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 51.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 13 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 14 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 51.8,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "buketan 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 53.8,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 1 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.2,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 2 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.5,
+    "warna_asli": null,
+    "warna_tebak": 8,
+    "warna_tanpa_dasar": 8,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 3 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.0,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 4 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.9,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.8,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.8,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 7 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 76.1,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 8 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.7,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 9 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 79.1,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 10 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.3,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 11 rumit.jpeg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 76.7,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 12 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 75.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 13 rumit.jpeg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.2,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 14 sedang.png",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.1,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "dayak 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.7,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 1 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 79.5,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 2 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 75.3,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 3 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 4 sederhana.png",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 41.3,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 5 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.5,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 6 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 73.9,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 7 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.9,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 8 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.7,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 9 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.7,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 10 sederhana.png",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 43.2,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 11 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.6,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 12 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.7,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 13 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 77.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 14 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.8,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "jlamprang 15 sederhana.png",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 1 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.9,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 2 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.7,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 3 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 4 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 5 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.3,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 6 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 7 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.2,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 8 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 9 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 10 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 11 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 12 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 13 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.1,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 14 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "kawung 15 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "liong 1 rumit.png",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 52.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "liong 2 sedang.jpeg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 57.3,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "liong 3 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.4,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "liong 4 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.2,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "liong 5 rumit.png",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.4,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "liong 6 sedang.jpeg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 59.5,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "liong 7 rumit.png",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.3,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "liong 8 sedang.jpeg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 52.2,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "liong 9 rumit.png",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.3,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "liong 10 sedang.jpeg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.9,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "liong 11 sederhana.png",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 55.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "liong 12 rumit.png",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.8,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "liong 13 rumit.png",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.5,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "liong 14 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 55.3,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "liong 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.6,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 1 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 55.9,
+    "warna_asli": null,
+    "warna_tebak": 8,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 2 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 40.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 3 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 46.7,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 41.3,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 5 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 44.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 43.9,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 7 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 48.6,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 8 sedang.png",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 44.9,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 9 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 37.1,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 10 sederhana.jpeg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sederhana",
+    "skor": 25.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 11 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 36.4,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 12 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sederhana",
+    "skor": 30.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 13 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sederhana",
+    "skor": 23.3,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 14 sedang.png",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 48.7,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "megamendung 15 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 40.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "parang 1 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "parang 2 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "parang 3 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "parang 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "parang 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 73.3,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "parang 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "parang 7 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 78.2,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "parang 8 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "parang 9 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "parang 10 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "parang 11 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "parang 12 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 55.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "parang 13 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "parang 14 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 42.0,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "parang 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 1 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.7,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 2 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.4,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 3 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 78.9,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 4 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 5 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.1,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 6 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.1,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 7 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 8 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 9 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 77.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 10 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.1,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 11 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 75.8,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 12 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.8,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 13 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 14 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 73.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sekarjagad 15 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 76.5,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 1 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.2,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 2 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 3 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 59.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.8,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.3,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 7 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.9,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 8 sedang.png",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.9,
+    "warna_asli": null,
+    "warna_tebak": 1,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 9 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 59.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 10 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 11 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 12 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 13 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 14 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidoluhur 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 1 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 76.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 2 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.9,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 3 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 77.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 76.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 7 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 8 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 80.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 9 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 78.7,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 10 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.3,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 11 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.7,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 12 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 13 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 14 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 76.8,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomukti 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 1 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.3,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 2 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 51.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 3 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 58.1,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 59.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 7 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.8,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 8 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 9 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 10 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.5,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 11 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.9,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 12 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 13 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.1,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 14 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "sidomulyo 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.8,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 1 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 57.5,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 2 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 55.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 3 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 4 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 50.0,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 5 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.1,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 6 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.7,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 7 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 8 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 58.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 9 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 59.5,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 10 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 55.0,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 11 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 12 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 42.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 13 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 14 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 53.2,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "singabarong 15 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 51.2,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 1 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.9,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 2 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 3 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.0,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 4 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.1,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 5 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.1,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 6 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.2,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 7 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.9,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 8 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 9 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.0,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 10 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 11 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.7,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 12 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.7,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 13 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 14 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "srikraton 15 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.7,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 1 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 2 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.2,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 3 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.7,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 4 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.9,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 5 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.7,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 6 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 75.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 7 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 75.7,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 8 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 9 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 73.8,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 10 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 73.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 11 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.8,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 12 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.2,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 13 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.9,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 14 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.1,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tribusono 15 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 80.4,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 1 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.4,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 2 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 58.9,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 3 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.5,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 4 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.3,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 5 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.1,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 6 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.9,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 7 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 53.4,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 8 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 60.5,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 9 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 75.0,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 10 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.4,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 11 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.4,
+    "warna_asli": null,
+    "warna_tebak": 5,
+    "warna_tanpa_dasar": 5,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 12 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.0,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 13 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 57.9,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 14 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 59.2,
+    "warna_asli": null,
+    "warna_tebak": 7,
+    "warna_tanpa_dasar": 7,
+    "catatan": ""
+  },
+  {
+    "file": "tujuhrupa 15 rumit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 64.9,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 1 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.6,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 2 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 76.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 3 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 61.0,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 73.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 74.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 7 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 8 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 9 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 81.5,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 10 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 77.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 11 sederhana.jpg",
+    "kerumitan_asli": "sederhana",
+    "kerumitan_tebak": "sedang",
+    "skor": 54.4,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 12 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 13 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 75.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 14 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.3,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "tuntrum 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 67.1,
+    "warna_asli": null,
+    "warna_tebak": 4,
+    "warna_tanpa_dasar": 4,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 1 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.8,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 2 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.2,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 3 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 68.5,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 78.2,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.6,
+    "warna_asli": null,
+    "warna_tebak": 6,
+    "warna_tanpa_dasar": 6,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 6 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 7 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.3,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 8 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 9 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 77.7,
+    "warna_asli": null,
+    "warna_tebak": 1,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 10 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 70.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 11 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.9,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 12 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 63.0,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 13 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.4,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 14 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "rumit",
+    "skor": 83.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wahyu_tumurun 15 sulit.jpg",
+    "kerumitan_asli": "rumit",
+    "kerumitan_tebak": "sedang",
+    "skor": 56.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 1 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 73.0,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 2 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.6,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 3 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 66.0,
+    "warna_asli": null,
+    "warna_tebak": 1,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 4 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 5 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.2,
+    "warna_asli": null,
+    "warna_tebak": 1,
+    "warna_tanpa_dasar": 1,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 6 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.7,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 7 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.8,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 8 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 62.1,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 9 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.4,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 10 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 71.1,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 11 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 73.1,
+    "warna_asli": null,
+    "warna_tebak": 3,
+    "warna_tanpa_dasar": 3,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 12 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 72.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 13 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 65.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 14 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "rumit",
+    "skor": 69.9,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  },
+  {
+    "file": "wirasat 15 sedang.jpg",
+    "kerumitan_asli": "sedang",
+    "kerumitan_tebak": "sedang",
+    "skor": 55.2,
+    "warna_asli": null,
+    "warna_tebak": 2,
+    "warna_tanpa_dasar": 2,
+    "catatan": ""
+  }
+]

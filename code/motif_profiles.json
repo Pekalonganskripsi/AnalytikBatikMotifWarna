@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "weight": 0.1,
+  "kelas": [
+    "sederhana",
+    "sedang",
+    "rumit"
+  ],
+  "profiles": {
+    "betawi": {
+      "nama": "Betawi",
+      "n": 15,
+      "base": 0.533,
+      "mean": 57.33,
+      "sd": 9.96,
+      "distribusi": {
+        "sederhana": 7,
+        "sedang": 8,
+        "rumit": 0
+      }
+    },
+    "bokor_kencono": {
+      "nama": "Bokor Kencono",
+      "n": 15,
+      "base": 1.067,
+      "mean": 67.59,
+      "sd": 3.98,
+      "distribusi": {
+        "sederhana": 2,
+        "sedang": 10,
+        "rumit": 3
+      }
+    },
+    "buketan": {
+      "nama": "Buketan",
+      "n": 15,
+      "base": 1.2,
+      "mean": 53.62,
+      "sd": 7.37,
+      "distribusi": {
+        "sederhana": 1,
+        "sedang": 10,
+        "rumit": 4
+      }
+    },
+    "dayak": {
+      "nama": "Dayak",
+      "n": 15,
+      "base": 1.4,
+      "mean": 70.73,
+      "sd": 5.18,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 9,
+        "rumit": 6
+      }
+    },
+    "jlamprang": {
+      "nama": "Jlamprang",
+      "n": 15,
+      "base": 0.0,
+      "mean": 66.08,
+      "sd": 10.69,
+      "distribusi": {
+        "sederhana": 15,
+        "sedang": 0,
+        "rumit": 0
+      }
+    },
+    "kawung": {
+      "nama": "Kawung",
+      "n": 15,
+      "base": 0.0,
+      "mean": 67.25,
+      "sd": 4.09,
+      "distribusi": {
+        "sederhana": 15,
+        "sedang": 0,
+        "rumit": 0
+      }
+    },
+    "liong": {
+      "nama": "Liong",
+      "n": 15,
+      "base": 1.4,
+      "mean": 58.62,
+      "sd": 4.33,
+      "distribusi": {
+        "sederhana": 1,
+        "sedang": 7,
+        "rumit": 7
+      }
+    },
+    "megamendung": {
+      "nama": "Mega Mendung",
+      "n": 15,
+      "base": 0.533,
+      "mean": 40.54,
+      "sd": 8.57,
+      "distribusi": {
+        "sederhana": 7,
+        "sedang": 8,
+        "rumit": 0
+      }
+    },
+    "parang": {
+      "nama": "Parang",
+      "n": 15,
+      "base": 0.733,
+      "mean": 63.03,
+      "sd": 9.15,
+      "distribusi": {
+        "sederhana": 4,
+        "sedang": 11,
+        "rumit": 0
+      }
+    },
+    "sekarjagad": {
+      "nama": "Sekar Jagad",
+      "n": 15,
+      "base": 2.0,
+      "mean": 71.44,
+      "sd": 4.41,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 0,
+        "rumit": 15
+      }
+    },
+    "sidoluhur": {
+      "nama": "Sidoluhur",
+      "n": 15,
+      "base": 1.0,
+      "mean": 64.47,
+      "sd": 3.95,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 15,
+        "rumit": 0
+      }
+    },
+    "sidomukti": {
+      "nama": "Sidomukti",
+      "n": 15,
+      "base": 0.733,
+      "mean": 72.47,
+      "sd": 5.25,
+      "distribusi": {
+        "sederhana": 4,
+        "sedang": 11,
+        "rumit": 0
+      }
+    },
+    "sidomulyo": {
+      "nama": "Sidomulyo",
+      "n": 15,
+      "base": 1.0,
+      "mean": 62.35,
+      "sd": 4.65,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 15,
+        "rumit": 0
+      }
+    },
+    "singabarong": {
+      "nama": "Singa Barong",
+      "n": 15,
+      "base": 2.0,
+      "mean": 55.29,
+      "sd": 4.82,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 0,
+        "rumit": 15
+      }
+    },
+    "srikraton": {
+      "nama": "Srikraton",
+      "n": 15,
+      "base": 2.0,
+      "mean": 65.14,
+      "sd": 5.09,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 0,
+        "rumit": 15
+      }
+    },
+    "tribusono": {
+      "nama": "Tribusono",
+      "n": 15,
+      "base": 2.0,
+      "mean": 72.75,
+      "sd": 3.07,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 0,
+        "rumit": 15
+      }
+    },
+    "tujuhrupa": {
+      "nama": "Tujuh Rupa",
+      "n": 15,
+      "base": 2.0,
+      "mean": 63.59,
+      "sd": 5.56,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 0,
+        "rumit": 15
+      }
+    },
+    "tuntrum": {
+      "nama": "Tuntrum",
+      "n": 15,
+      "base": 0.933,
+      "mean": 70.25,
+      "sd": 6.7,
+      "distribusi": {
+        "sederhana": 1,
+        "sedang": 14,
+        "rumit": 0
+      }
+    },
+    "wahyu_tumurun": {
+      "nama": "Wahyu Tumurun",
+      "n": 15,
+      "base": 1.867,
+      "mean": 68.2,
+      "sd": 7.42,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 2,
+        "rumit": 13
+      }
+    },
+    "wirasat": {
+      "nama": "Wirasat",
+      "n": 15,
+      "base": 1.0,
+      "mean": 67.07,
+      "sd": 5.22,
+      "distribusi": {
+        "sederhana": 0,
+        "sedang": 15,
+        "rumit": 0
+      }
+    }
+  }
+}

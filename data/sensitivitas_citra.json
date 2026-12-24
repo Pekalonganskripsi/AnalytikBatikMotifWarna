@@ -1,0 +1,110 @@
+{
+  "n_all": 300,
+  "n_photo": 281,
+  "digital_per_motif": {
+    "betawi": 3,
+    "buketan": 1,
+    "dayak": 2,
+    "jlamprang": 2,
+    "megamendung": 6,
+    "parang": 2,
+    "sekarjagad": 1,
+    "singabarong": 2
+  },
+  "sisa_per_motif": {
+    "betawi": 12,
+    "bokorkencono": 15,
+    "buketan": 14,
+    "dayak": 13,
+    "jlamprang": 13,
+    "kawung": 15,
+    "liong": 15,
+    "megamendung": 9,
+    "parang": 13,
+    "sekarjagad": 14,
+    "sidoluhur": 15,
+    "sidomukti": 15,
+    "sidomulyo": 15,
+    "singabarong": 13,
+    "srikraton": 15,
+    "tribusono": 15,
+    "tujuhrupa": 15,
+    "tuntrum": 15,
+    "wahyutumurun": 15,
+    "wirasat": 15
+  },
+  "human": {
+    "all": {
+      "n": 300,
+      "agree_persen": 82.3,
+      "kappa": 0.732,
+      "qwk": 0.851
+    },
+    "photo": {
+      "n": 281,
+      "agree_persen": 82.6,
+      "kappa": 0.734,
+      "qwk": 0.85
+    }
+  },
+  "sistem": {
+    "all": {
+      "n": 300,
+      "akurasi_persen": 78.0,
+      "macro_f1": 0.764,
+      "kappa": 0.655,
+      "qwk": 0.784,
+      "sepakat": {
+        "n": 247,
+        "benar": 209,
+        "persen": 84.6
+      },
+      "sengketa": {
+        "n": 53,
+        "benar": 25,
+        "persen": 47.2
+      },
+      "distribusi_pred": {
+        "1": 166,
+        "0": 39,
+        "2": 95
+      }
+    },
+    "photo": {
+      "n": 281,
+      "akurasi_persen": 78.6,
+      "macro_f1": 0.769,
+      "kappa": 0.664,
+      "qwk": 0.792,
+      "sepakat": {
+        "n": 232,
+        "benar": 200,
+        "persen": 86.2
+      },
+      "sengketa": {
+        "n": 49,
+        "benar": 21,
+        "persen": 42.9
+      },
+      "distribusi_pred": {
+        "0": 38,
+        "1": 149,
+        "2": 94
+      }
+    }
+  },
+  "konsensus_sama_a1": {
+    "all": [
+      269,
+      300
+    ],
+    "photo": [
+      252,
+      281
+    ]
+  },
+  "sengketa": {
+    "all": 53,
+    "photo": 49
+  }
+}

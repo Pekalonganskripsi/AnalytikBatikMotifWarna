@@ -1,0 +1,54 @@
+kode,motif,nomor,rater1,rater2,rater3,konsensus,status
+ADJ-001,betawi,6,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-002,tuntrum,1,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-003,betawi,11,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-004,buketan,1,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-005,srikraton,8,rumit,sedang,sederhana,sedang,median (3 beda)
+ADJ-006,sidoluhur,15,sedang,rumit,sederhana,sedang,median (3 beda)
+ADJ-007,bokorkencono,8,rumit,sedang,sedang,sedang,mayoritas 2/3
+ADJ-008,wirasat,6,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-009,wirasat,12,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-010,sidomukti,6,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-011,bokorkencono,15,rumit,sedang,sedang,sedang,mayoritas 2/3
+ADJ-012,sidomukti,4,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-013,parang,11,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-014,tuntrum,13,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-015,sidomukti,11,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-016,megamendung,6,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-017,tuntrum,9,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-018,sidomukti,8,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-019,betawi,8,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-020,betawi,10,sedang,rumit,sedang,sedang,mayoritas 2/3
+ADJ-021,sidomukti,14,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-022,bokorkencono,11,sedang,rumit,sedang,sedang,mayoritas 2/3
+ADJ-023,wirasat,7,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-024,tuntrum,2,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-025,parang,1,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-026,srikraton,10,rumit,sedang,sedang,sedang,mayoritas 2/3
+ADJ-027,dayak,6,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-028,srikraton,2,rumit,sedang,sedang,sedang,mayoritas 2/3
+ADJ-029,wirasat,13,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-030,buketan,10,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-031,kawung,1,sederhana,sedang,sederhana,sederhana,mayoritas 2/3
+ADJ-032,wirasat,8,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-033,wirasat,11,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-034,sidoluhur,7,sedang,rumit,sedang,sedang,mayoritas 2/3
+ADJ-035,wirasat,2,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-036,buketan,13,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-037,sidomukti,9,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-038,sidoluhur,6,sedang,rumit,sedang,sedang,mayoritas 2/3
+ADJ-039,bokorkencono,10,sederhana,sedang,sedang,sedang,mayoritas 2/3
+ADJ-040,betawi,12,sedang,sederhana,sedang,sedang,mayoritas 2/3
+ADJ-041,betawi,4,sederhana,sedang,rumit,sedang,median (3 beda)
+ADJ-042,wirasat,5,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-043,tuntrum,4,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-044,srikraton,7,rumit,sedang,sedang,sedang,mayoritas 2/3
+ADJ-045,tuntrum,7,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-046,sidomukti,13,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-047,tuntrum,8,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-048,wirasat,1,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-049,bokorkencono,12,sederhana,sedang,sederhana,sederhana,mayoritas 2/3
+ADJ-050,bokorkencono,6,sedang,rumit,sedang,sedang,mayoritas 2/3
+ADJ-051,megamendung,1,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-052,megamendung,2,sedang,sederhana,sederhana,sederhana,mayoritas 2/3
+ADJ-053,liong,1,rumit,sedang,rumit,rumit,mayoritas 2/3

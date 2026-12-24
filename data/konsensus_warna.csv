@@ -1,0 +1,10 @@
+kode,motif,nomor,r1,r2,r3,konsensus,status,selisih_r1_r2,selisih_r1_r3,selisih_r2_r3,warna_dasar,warna_terlihat,n_terlihat,yakin,catatan
+WARNA-001,betawi,6,6,5,5,5,mayoritas r2+r3,1,1,0,orange,5,1,5,
+WARNA-002,betawi,4,3,4,4,4,mayoritas r2+r3,-1,-1,0,hitam,4,1,4,
+WARNA-003,betawi,15,3,4,4,4,mayoritas r2+r3,-1,-1,0,biru,5,1,4,
+WARNA-004,bokorkencono,13,2,3,3,3,mayoritas r2+r3,-1,-1,0,hitam,4,1,3,
+WARNA-005,betawi,10,5,3,3,3,mayoritas r2+r3,2,2,0,hitam,6,1,5,
+WARNA-006,bokorkencono,14,3,4,3,3,mayoritas r1+r3,-1,0,1,biru tua,4,1,3,
+WARNA-007,betawi,9,4,3,3,3,mayoritas r2+r3,1,1,0,biru muda,3,1,2,
+WARNA-008,betawi,14,3,4,3,3,mayoritas r1+r3,-1,0,1,biru muda,3,1,2,
+WARNA-009,betawi,11,4,3,3,3,mayoritas r2+r3,1,1,0,hitam,4,1,3,

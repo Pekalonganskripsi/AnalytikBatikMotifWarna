@@ -1,0 +1,16 @@
+motif,nomor,rater,jumlah_asli,jumlah_final,alasan,status
+betawi,1,rater1,5,4,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+betawi,2,rater1,4,3,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+betawi,3,rater1,3,2,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+betawi,4,rater1,4,3,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+betawi,5,rater1,4,3,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+betawi,6,rater1,7,6,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+betawi,7,rater1,5,4,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+betawi,8,rater1,3,2,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+betawi,9,rater1,5,4,"Nama file memuat putih dan angka rater 1 sama dengan jumlah nama termasuk putih; putih tidak dihitung",diterapkan
+bokorkencono,13,rater2,,3,"Arsip rater 2 tidak mencantumkan angka warna; suplemen dari peneliti 12 Des 2026",diterapkan
+bokorkencono,14,rater2,,4,"Arsip rater 2 tidak mencantumkan angka warna; suplemen dari peneliti 12 Des 2026",diterapkan
+bokorkencono,15,rater2,,3,"Arsip rater 2 tidak mencantumkan angka warna; suplemen dari peneliti 12 Des 2026",diterapkan
+betawi,4,rater2,4,3,"Angka rater 2 sama dengan jumlah nama termasuk putih; diduga putih ikut terhitung",usulan
+betawi,14,rater2,4,3,"Angka rater 2 sama dengan jumlah nama termasuk putih; diduga putih ikut terhitung",usulan
+betawi,15,rater2,4,3,"Angka rater 2 sama dengan jumlah nama termasuk putih; diduga putih ikut terhitung",usulan
