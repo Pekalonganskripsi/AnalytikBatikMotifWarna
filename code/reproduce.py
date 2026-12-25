@@ -193,6 +193,28 @@ def icc_2_1(x, y):
     )
 
 
+def krippendorff_alpha(pairs, delta2):
+    """Alpha Krippendorff untuk dua rater tanpa data hilang: 1 - Do/De.
+
+    Do = rata-rata delta2 teramati; De = delta2 diharapkan dari distribusi
+    marginal (tanpa penggantian). ``pairs`` daftar (a, b); ``delta2`` fungsi
+    jarak >= 0 (interval/ordinal).
+    """
+    cnt = Counter()
+    for a, b in pairs:
+        cnt[a] += 1
+        cnt[b] += 1
+    vals = sorted(cnt)
+    n_total = sum(cnt.values())
+    do = float(np.mean([delta2(a, b) for a, b in pairs])) if pairs else float("nan")
+    num = 0.0
+    for i, c in enumerate(vals):
+        for d in vals[i + 1:]:
+            num += 2 * cnt[c] * cnt[d] * delta2(c, d)
+    de = num / (n_total * (n_total - 1)) if n_total > 1 else float("nan")
+    return float(1.0 - do / de) if de else float("nan")
+
+
 # ------------------------------------------------------------------- prediksi
 def loo_predictions(labels, scores, weight=BOBOT_DEPLOYED):
     """Prediksi leave-one-out: base motif + weight * z(skor visual)."""
@@ -232,6 +254,16 @@ def run_all():
     # ---------- reliabilitas manusia: kerumitan
     human = classification_metrics(r1, {k: IDX[v] for k, v in r2.items()})
     human_dist = {name: dict(Counter(vals)) for name, vals in (("A1", r1.values()), ("A2", r2.values()), ("konsensus", konsensus.values()))}
+    # Alpha Krippendorff: kerumitan (interval pada kode ordinal) dan warna (interval)
+    alpha_krippendorff = {
+        "complexity": krippendorff_alpha(
+            [(IDX[r1[k]], IDX[r2[k]]) for k in sorted(r1)], lambda a, b: (a - b) ** 2
+        ),
+        "color": krippendorff_alpha(
+            [(int(row["r1_warna"]), int(row["r2_warna"])) for row in xlsx],
+            lambda a, b: (a - b) ** 2,
+        ),
+    }
 
     # ---------- reliabilitas & akurasi sistem: jumlah warna
     rr1 = np.array([int(row["r1_warna"]) for row in xlsx])
@@ -263,6 +295,20 @@ def run_all():
         "dist_system": {str(k): int(v) for k, v in sorted(Counter(sys_color.tolist()).items())},
     }
 
+    # ---------- beban koreksi warna (usulan sistem vs A1): skenario human-in-the-loop
+    diff_sistem_a1 = np.abs(sys_color - rr1)
+    correction_burden = {
+        "n": len(xlsx),
+        "exact": int((diff_sistem_a1 == 0).sum()),
+        "exact_pct": float((diff_sistem_a1 == 0).mean()),
+        "need_correction": int((diff_sistem_a1 > 0).sum()),
+        "need_correction_pct": float((diff_sistem_a1 > 0).mean()),
+        "within_1": int((diff_sistem_a1 <= 1).sum()),
+        "within_1_pct": float((diff_sistem_a1 <= 1).mean()),
+        "mae": float(diff_sistem_a1.mean()),
+        "dist_abs_diff": {str(k): int(v) for k, v in sorted(Counter(diff_sistem_a1.tolist()).items())},
+    }
+
     # ---------- performa kerumitan sistem
     pred_r1 = loo_predictions(r1, scores, BOBOT_DEPLOYED)
     prior_r1 = loo_predictions(r1, scores, 0.0)
@@ -279,6 +325,10 @@ def run_all():
     metrics["deployed_vs_A2"]["ci"] = bootstrap_ci(r2, pred_r1)
     metrics["deployed_vs_konsensus"]["ci"] = bootstrap_ci(konsensus, pred_r1)
     metrics["prior_vs_konsensus"]["ci"] = bootstrap_ci(konsensus, prior_r1)
+
+    # Tanpa prior motif: ambang visual murni 35/68 (kondisi foto baru belum berlabel motif)
+    pred_visual = {k: (0 if scores[k] < 35.0 else (1 if scores[k] < 68.0 else 2)) for k in scores}
+    visual_only = classification_metrics(konsensus, pred_visual)
 
     # subgroup: motif seragam vs bervariasi menurut label A1
     labels_per_motif = defaultdict(set)
@@ -370,6 +420,9 @@ def run_all():
         "mcnemar": mcnemar,
         "uniform_motifs": sorted(uniform_motifs),
         "mixed_motifs": sorted(mixed_motifs),
+        "alpha_krippendorff": alpha_krippendorff,
+        "correction_burden": correction_burden,
+        "visual_only_no_prior": visual_only,
     }
 
 
@@ -412,6 +465,21 @@ def main():
     print(f"  manusia: exact={_fmt_pct(hs['accuracy'])} kappa={hs['kappa']:.3f} qwk={hs['qwk']:.3f}")
     print(f"  sistem:  acc={_fmt_pct(ss['accuracy'])} kappa={ss['kappa']:.3f} qwk={ss['qwk']:.3f} macro_f1={ss['macro_f1']:.3f}")
     print(f"  sepakat={sens['agreed_correct']}/{sens['agreed_n']} sengketa={sens['disputed_correct']}/{sens['disputed_n']} konsensus=A1 {sens['consensus_same_as_A1']}/{sens['n_photo']}")
+
+    ak = res["alpha_krippendorff"]
+    print("\nALPHA KRIPPENDORFF (A1-A2)")
+    print(f"  kerumitan (interval pada kode ordinal): {ak['complexity']:.3f}")
+    print(f"  warna (interval): {ak['color']:.3f}")
+
+    cb = res["correction_burden"]
+    print("\nBEBAN KOREKSI WARNA (usulan sistem vs A1)")
+    print(f"  perlu koreksi = {cb['need_correction']}/{cb['n']} ({_fmt_pct(cb['need_correction_pct'])})")
+    print(f"  dalam +/-1 warna = {_fmt_pct(cb['within_1_pct'])} | MAE = {cb['mae']:.3f}")
+    print(f"  distribusi |selisih| = {cb['dist_abs_diff']}")
+
+    vo = res["visual_only_no_prior"]
+    print("\nTANPA PRIOR MOTIF (visual murni, ambang 35/68) vs konsensus")
+    print(f"  acc={_fmt_pct(vo['accuracy'])} kappa={vo['kappa']:.3f} qwk={vo['qwk']:.3f} macro_f1={vo['macro_f1']:.3f}")
 
 
 if __name__ == "__main__":

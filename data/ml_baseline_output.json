@@ -1,0 +1,39 @@
+{
+ "models": {
+  "Regresi ordinal Gradient Boosting": {
+   "akurasi": 0.41,
+   "macro_f1": 0.34738200648481676,
+   "kappa": 0.05620134371334107,
+   "qwk": 0.08832128019695329
+  },
+  "Regresi ordinal Ridge": {
+   "akurasi": 0.4166666666666667,
+   "macro_f1": 0.29563151377261115,
+   "kappa": 0.047256097560975596,
+   "qwk": 0.04901243599122174
+  },
+  "Random Forest (500 pohon)": {
+   "akurasi": 0.37333333333333335,
+   "macro_f1": 0.3670013467974618,
+   "kappa": 0.033915724563206684,
+   "qwk": 0.11799761620977356
+  },
+  "SVM RBF": {
+   "akurasi": 0.3466666666666667,
+   "macro_f1": 0.34538998559584283,
+   "kappa": -0.013863025036209509,
+   "qwk": 0.09000249314385433
+  }
+ },
+ "degenerate_mode": "sedang",
+ "degenerate_acc": 0.4,
+ "features": [
+  "edge_density",
+  "glcm_entropy",
+  "fractal_dimension",
+  "component_density",
+  "fft_high_ratio",
+  "warna_tebak"
+ ],
+ "n": 300
+}

@@ -4,7 +4,8 @@
 | --- | --- |
 | `batik_analyzer.py` | Kode metode computer vision deterministik: kualitas foto, skor kerumitan motif (fitur tepi, GLCM, fraktal, FFT, LBP) dan segmentasi jumlah warna di ruang CIELAB. Versi algoritma `cv-0.3.0`. |
 | `motif_profiles.json` | Profil rata-rata dan simpangan baku skor visual per motif untuk kalibrasi leave-one-out (bobot 0,10). |
-| `reproduce.py` | Menghitung ulang metrik utama dari berkas di `data/` dan mencetak angka yang dipakai naskah. |
+| `reproduce.py` | Menghitung ulang metrik utama dari berkas di `data/` dan mencetak angka yang dipakai naskah (termasuk Alpha Krippendorff, kerumitan tanpa-prior, dan beban koreksi warna). |
+| `ml_baseline.py` | Baseline pembelajaran mesin untuk estimasi kerumitan tanpa prior motif (regresi ordinal Gradient Boosting/Ridge, Random Forest, SVM RBF) dengan validasi leave-one-motif-out. Membutuhkan scikit-learn; membaca `data/fitur_motif.json`. |
 
 ## Menjalankan
 
@@ -13,6 +14,7 @@ Dari akar repositori:
 ```bash
 python -m pip install -r requirements.txt
 python code/reproduce.py
+python code/ml_baseline.py   # baseline ML (butuh scikit-learn)
 ```
 
 Keluaran `reproduce.py` harus memuat angka utama berikut:
@@ -22,7 +24,10 @@ Keluaran `reproduce.py` harus memuat angka utama berikut:
 - sistem vs A1: akurasi 84,3%;
 - jumlah warna manusia: 80,7% tepat, MAE 0,193, ICC 0,953;
 - jumlah warna sistem: 35,3% tepat, MAE 0,897, ICC 0,668;
-- sensitivitas tanpa 19 citra digital/vektor (n=281): akurasi sistem 78,6%, QWK 0,792.
+- sensitivitas tanpa 19 citra digital/vektor (n=281): akurasi sistem 78,6%, QWK 0,792;
+- Alpha Krippendorff (A1–A2): kerumitan 0,850, warna 0,952;
+- kerumitan tanpa prior motif (visual murni, ambang 35/68): akurasi 44,0%;
+- beban koreksi warna: 64,7% usulan perlu koreksi, 81,0% dalam ±1 warna.
 
 ## Catatan reproduksi
 

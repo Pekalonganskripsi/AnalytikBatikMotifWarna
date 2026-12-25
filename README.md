@@ -13,6 +13,7 @@ kode metode, data label/anotasi, citra penelitian, dan luaran evaluasi terarsip.
 │   ├── batik_analyzer.py              # Metode computer vision (cv-0.3.0)
 │   ├── motif_profiles.json            # Profil motif untuk kalibrasi
 │   ├── reproduce.py                   # Reproduksi metrik utama via CLI
+│   ├── ml_baseline.py                 # Baseline ML tanpa prior (scikit-learn)
 │   └── README.md
 ├── data/
 │   ├── foto/                          # 300 citra, 20 motif × 15
@@ -22,6 +23,8 @@ kode metode, data label/anotasi, citra penelitian, dan luaran evaluasi terarsip.
 │   ├── warna_analisis.json            # Analisis kesepakatan jumlah warna
 │   ├── sensitivitas_citra.json        # Analisis sensitivitas n=281
 │   ├── audit_citra_digital.csv        # Audit 19 citra digital/vektor
+│   ├── fitur_motif.json               # Fitur motif per citra (keluaran analyzer)
+│   ├── ml_baseline_output.json        # Keluaran baseline ML (code/ml_baseline.py)
 │   └── README.md                      # Dokumentasi setiap berkas data
 └── requirements.txt
 ```
@@ -33,6 +36,7 @@ git clone https://github.com/Pekalonganskripsi/AnalytikBatikMotifWarna.git
 cd AnalytikBatikMotifWarna
 python -m pip install -r requirements.txt
 python code/reproduce.py
+python code/ml_baseline.py   # baseline ML (butuh scikit-learn)
 ```
 
 Untuk melihat analisis langkah demi langkah, buka
@@ -53,6 +57,10 @@ dapat dijalankan dari awal tanpa langkah persiapan tambahan selain
 | Jumlah warna manusia (label final) | 242/300 (80,7%); MAE 0,193; ICC(2,1) 0,953 |
 | Jumlah warna sistem vs rater 1 | 106/300 (35,3%); MAE 0,897; ICC(2,1) 0,668 |
 | Sensitivitas tanpa 19 citra digital (n=281) | akurasi sistem 78,6%; QWK 0,792 |
+| Alpha Krippendorff (A1–A2) | kerumitan 0,850; warna 0,952 |
+| Kerumitan tanpa prior motif (visual murni) | 44,0% vs konsensus |
+| Beban koreksi warna (sistem vs A1) | 64,7% perlu koreksi; 81,0% dalam ±1 warna |
+| Baseline ML tanpa prior (leave-one-motif-out) | ordinal GBR 41,0%; Ridge 41,7%; RF 37,3%; SVM 34,7% |
 
 Angka di atas berasal dari berkas terarsip di `data/`. Notebook juga menghitung
 ulang metrik dari `123.xlsx`, `hasil.json`, dan `annotator_agreement.csv`, lalu
@@ -72,5 +80,8 @@ mencocokkannya dengan `evaluasi_konsensus.json`, `warna_analisis.json`, dan
   sensitivitas tanpa 19 citra itu dilaporkan terpisah (n=281).
 - **Tiga suplemen jumlah warna rater 2 untuk Bokor Kencono 13–15** dan koreksi
   putih Betawi tercatat di `data/warna_koreksi.csv`.
+- **Sumber citra:** seluruh citra batik berasal dari dataset publik Kaggle
+  `hydiexe/dataset-fix`, dipakai semata sebagai sumber citra motif; citra mentah
+  tidak berlabel kerumitan/warna, sehingga seluruh label murni dari anotator.
 - Repositori ini tidak memuat kredensial, data pribadi, berkas sesi, atau kode
   proyek lain.
