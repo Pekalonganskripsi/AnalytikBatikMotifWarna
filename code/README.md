@@ -6,6 +6,7 @@
 | `motif_profiles.json` | Profil rata-rata dan simpangan baku skor visual per motif untuk kalibrasi leave-one-out (bobot 0,10). |
 | `reproduce.py` | Menghitung ulang metrik utama dari berkas di `data/` dan mencetak angka yang dipakai naskah (termasuk Alpha Krippendorff, kerumitan tanpa-prior, dan beban koreksi warna). |
 | `ml_baseline.py` | Baseline pembelajaran mesin untuk estimasi kerumitan tanpa prior motif (regresi ordinal Gradient Boosting/Ridge, Random Forest, SVM RBF) dengan validasi leave-one-motif-out. Membutuhkan scikit-learn; membaca `data/fitur_motif.json`. |
+| `analisis_uji_pengguna.py` | Analisis deskriptif survei persepsi kegunaan pendahuluan (n=10): profil, skor SUS, persepsi P1–P5, kepercayaan. Membaca `data/uji_pengguna_*.csv`. |
 
 ## Menjalankan
 
@@ -15,6 +16,7 @@ Dari akar repositori:
 python -m pip install -r requirements.txt
 python code/reproduce.py
 python code/ml_baseline.py   # baseline ML (butuh scikit-learn)
+python code/analisis_uji_pengguna.py   # survei persepsi pengguna (n=10)
 ```
 
 Keluaran `reproduce.py` harus memuat angka utama berikut:
@@ -27,7 +29,8 @@ Keluaran `reproduce.py` harus memuat angka utama berikut:
 - sensitivitas tanpa 19 citra digital/vektor (n=281): akurasi sistem 78,6%, QWK 0,792;
 - Alpha Krippendorff (A1–A2): kerumitan 0,850, warna 0,952;
 - kerumitan tanpa prior motif (visual murni, ambang 35/68): akurasi 44,0%;
-- beban koreksi warna: 64,7% usulan perlu koreksi, 81,0% dalam ±1 warna.
+- beban koreksi warna: 64,7% usulan perlu koreksi, 81,0% dalam ±1 warna;
+- survei persepsi pengguna (n=10): SUS rerata 86,2 (SD 5,2); persepsi 4,46/5; kepercayaan 4,30/5.
 
 ## Catatan reproduksi
 

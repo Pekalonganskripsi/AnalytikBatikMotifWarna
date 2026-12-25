@@ -14,6 +14,7 @@ kode metode, data label/anotasi, citra penelitian, dan luaran evaluasi terarsip.
 │   ├── motif_profiles.json            # Profil motif untuk kalibrasi
 │   ├── reproduce.py                   # Reproduksi metrik utama via CLI
 │   ├── ml_baseline.py                 # Baseline ML tanpa prior (scikit-learn)
+│   ├── analisis_uji_pengguna.py       # Analisis deskriptif survei persepsi (n=10)
 │   └── README.md
 ├── data/
 │   ├── foto/                          # 300 citra, 20 motif × 15
@@ -25,6 +26,10 @@ kode metode, data label/anotasi, citra penelitian, dan luaran evaluasi terarsip.
 │   ├── audit_citra_digital.csv        # Audit 19 citra digital/vektor
 │   ├── fitur_motif.json               # Fitur motif per citra (keluaran analyzer)
 │   ├── ml_baseline_output.json        # Keluaran baseline ML (code/ml_baseline.py)
+│   ├── uji_pengguna_profil.csv        # Profil 10 responden (anonim, tanpa usia)
+│   ├── uji_pengguna_persepsi.csv      # Persepsi P1–P5 + kepercayaan (1–5)
+│   ├── uji_pengguna_sus.csv           # 10 item SUS + skor 0–100
+│   ├── uji_pengguna_komentar.csv      # Masukan terbuka responden
 │   └── README.md                      # Dokumentasi setiap berkas data
 └── requirements.txt
 ```
@@ -37,6 +42,7 @@ cd AnalytikBatikMotifWarna
 python -m pip install -r requirements.txt
 python code/reproduce.py
 python code/ml_baseline.py   # baseline ML (butuh scikit-learn)
+python code/analisis_uji_pengguna.py   # survei persepsi pengguna (n=10)
 ```
 
 Untuk melihat analisis langkah demi langkah, buka
@@ -61,11 +67,15 @@ dapat dijalankan dari awal tanpa langkah persiapan tambahan selain
 | Kerumitan tanpa prior motif (visual murni) | 44,0% vs konsensus |
 | Beban koreksi warna (sistem vs A1) | 64,7% perlu koreksi; 81,0% dalam ±1 warna |
 | Baseline ML tanpa prior (leave-one-motif-out) | ordinal GBR 41,0%; Ridge 41,7%; RF 37,3%; SVM 34,7% |
+| Survei persepsi pengguna (n=10, berbasis demo) | SUS rerata 86,2 (SD 5,2); persepsi 4,46/5; kepercayaan 4,30/5 |
+| Profil responden | 6 pengrajin, 2 pemilik butik, 2 konsumen; pengalaman median 10 tahun |
 
 Angka di atas berasal dari berkas terarsip di `data/`. Notebook juga menghitung
 ulang metrik dari `123.xlsx`, `hasil.json`, dan `annotator_agreement.csv`, lalu
 mencocokkannya dengan `evaluasi_konsensus.json`, `warna_analisis.json`, dan
-`sensitivitas_citra.json`.
+`sensitivitas_citra.json`. Metrik survei pengguna dihitung dari CSV anonim
+`data/uji_pengguna_*.csv` oleh `code/analisis_uji_pengguna.py` dan notebook.
+Survei ini eksploratif (berbasis demo, tanpa pengukuran waktu/kinerja tugas).
 
 ## Batasan dan catatan reproduksi
 
@@ -83,5 +93,9 @@ mencocokkannya dengan `evaluasi_konsensus.json`, `warna_analisis.json`, dan
 - **Sumber citra:** seluruh citra batik berasal dari dataset publik Kaggle
   `hydiexe/dataset-fix`, dipakai semata sebagai sumber citra motif; citra mentah
   tidak berlabel kerumitan/warna, sehingga seluruh label murni dari anotator.
+- **Survei persepsi pengguna bersifat pendahuluan** (n=10, berbasis demo):
+  tidak mengukur waktu penyelesaian atau kinerja tugas, dan data disimpan
+  anonim tanpa usia maupun nama. Angka SUS 86,2 menunjukkan penerimaan awal,
+  bukan bukti efisiensi kerja.
 - Repositori ini tidak memuat kredensial, data pribadi, berkas sesi, atau kode
   proyek lain.

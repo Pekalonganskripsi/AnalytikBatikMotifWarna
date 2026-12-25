@@ -40,6 +40,16 @@ dilaporkan terpisah (n=281).
 | `sensitivitas_citra.json` | Keluaran analisis sensitivitas n=300 vs n=281 foto tanpa 19 citra digital/vektor. |
 | `fitur_motif.json` | Fitur motif per citra (edge density, entropi GLCM, dimensi fraktal, kepadatan komponen, rasio FFT, LBP, skor, jumlah warna) — keluaran deterministik `code/batik_analyzer.py` pada `data/foto/`; dibaca `code/ml_baseline.py`. |
 | `ml_baseline_output.json` | Keluaran baseline pembelajaran mesin tanpa prior (regresi ordinal Gradient Boosting/Ridge, Random Forest, SVM RBF; leave-one-motif-out). Dihasilkan oleh `code/ml_baseline.py`. |
+| `uji_pengguna_profil.csv` | Profil anonim 10 responden survei persepsi: `id`, `peran`, `pengalaman_tahun`, `pernah_pakai_aplikasi` (tanpa nama/usia). |
+| `uji_pengguna_persepsi.csv` | Persepsi P1–P5 dan kepercayaan pada usulan sistem, skala 1–5, per responden. |
+| `uji_pengguna_sus.csv` | Jawaban 10 item System Usability Scale (S1–S10, skala 1–5) dan skor SUS 0–100 per responden. |
+| `uji_pengguna_komentar.csv` | Masukan terbuka responden (membantu, membingungkan, saran); teks telah dipisahkan dari identitas. |
+
+**Survei persepsi pengguna.** Data `uji_pengguna_*.csv` berasal dari studi
+persepsi kegunaan pendahuluan (n=10) berbasis demonstrasi alur modul, bukan uji
+kinerja tugas atau pengukuran waktu. Data dianonimkan; usia tidak disertakan.
+Rerata SUS 86,2 (SD 5,2; median 83,8; rentang 80,0–95,0), persepsi keseluruhan
+4,46/5, kepercayaan 4,30/5. Analisis: `code/analisis_uji_pengguna.py`.
 
 ## Pemetaan singkat
 
