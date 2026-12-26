@@ -1,0 +1,30 @@
+{
+ "sumber": "Kaggle hydiexe/dataset-fix",
+ "url": "https://www.kaggle.com/datasets/hydiexe/dataset-fix",
+ "versi": 1,
+ "lisensi_metadata_kaggle": "CC0",
+ "label_bawaan": "nama motif (20 kelas); tidak ada label kerumitan/warna",
+ "divalidasi_ahli_batik": false,
+ "jumlah_citra": 300,
+ "jumlah_motif": 20,
+ "citra_per_motif": 15,
+ "audit": {
+  "foto": 281,
+  "digital": 19,
+  "digital_subtipe": {
+   "ilustrasi vektor": 14,
+   "line art digital": 2,
+   "pola vektor": 1,
+   "lembar pola digital": 1,
+   "grafis ambang hitam-putih": 1
+  }
+ },
+ "resolusi_sisi_terpanjang_px": {
+  "min": 100,
+  "median": 783.0,
+  "mean": 772.4,
+  "max": 3648,
+  "q1": 505.25,
+  "q3": 960.0
+ }
+}

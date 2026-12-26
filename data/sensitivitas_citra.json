@@ -1,110 +1,105 @@
 {
-  "n_all": 300,
-  "n_photo": 281,
-  "digital_per_motif": {
-    "betawi": 3,
-    "buketan": 1,
-    "dayak": 2,
-    "jlamprang": 2,
-    "megamendung": 6,
-    "parang": 2,
-    "sekarjagad": 1,
-    "singabarong": 2
+ "utama": {
+  "n": 281,
+  "kriteria": "foto kain (kategori=foto); 19 citra digital/vektor dikecualikan"
+ },
+ "sensitivitas": {
+  "n": 300,
+  "kriteria": "semua citra"
+ },
+ "kerumitan": {
+  "utama": {
+   "human": {
+    "acc": 0.8256227758007118,
+    "kappa": 0.7335049451293862,
+    "qwk": 0.8500713220161809,
+    "macro_f1": 0.8129237550948077
+   },
+   "alpha_ordinal": 0.8659241314399367,
+   "alpha_interval": 0.8496496803093534,
+   "no_prior": {
+    "acc": 0.43416370106761565,
+    "kappa": 0.08455927549891412,
+    "qwk": 0.017591564927858072,
+    "macro_f1": 0.33123944613306316
+   },
+   "prior": {
+    "acc": 0.7864768683274022,
+    "kappa": 0.6641166626822855,
+    "qwk": 0.7916975537435137,
+    "macro_f1": 0.7686756631442969
+   },
+   "prior_only": {
+    "acc": 0.7259786476868327,
+    "kappa": 0.5694472081824332,
+    "qwk": 0.724178547765699,
+    "macro_f1": 0.7056059760527114
+   }
   },
-  "sisa_per_motif": {
-    "betawi": 12,
-    "bokorkencono": 15,
-    "buketan": 14,
-    "dayak": 13,
-    "jlamprang": 13,
-    "kawung": 15,
-    "liong": 15,
-    "megamendung": 9,
-    "parang": 13,
-    "sekarjagad": 14,
-    "sidoluhur": 15,
-    "sidomukti": 15,
-    "sidomulyo": 15,
-    "singabarong": 13,
-    "srikraton": 15,
-    "tribusono": 15,
-    "tujuhrupa": 15,
-    "tuntrum": 15,
-    "wahyutumurun": 15,
-    "wirasat": 15
-  },
-  "human": {
-    "all": {
-      "n": 300,
-      "agree_persen": 82.3,
-      "kappa": 0.732,
-      "qwk": 0.851
-    },
-    "photo": {
-      "n": 281,
-      "agree_persen": 82.6,
-      "kappa": 0.734,
-      "qwk": 0.85
-    }
-  },
-  "sistem": {
-    "all": {
-      "n": 300,
-      "akurasi_persen": 78.0,
-      "macro_f1": 0.764,
-      "kappa": 0.655,
-      "qwk": 0.784,
-      "sepakat": {
-        "n": 247,
-        "benar": 209,
-        "persen": 84.6
-      },
-      "sengketa": {
-        "n": 53,
-        "benar": 25,
-        "persen": 47.2
-      },
-      "distribusi_pred": {
-        "1": 166,
-        "0": 39,
-        "2": 95
-      }
-    },
-    "photo": {
-      "n": 281,
-      "akurasi_persen": 78.6,
-      "macro_f1": 0.769,
-      "kappa": 0.664,
-      "qwk": 0.792,
-      "sepakat": {
-        "n": 232,
-        "benar": 200,
-        "persen": 86.2
-      },
-      "sengketa": {
-        "n": 49,
-        "benar": 21,
-        "persen": 42.9
-      },
-      "distribusi_pred": {
-        "0": 38,
-        "1": 149,
-        "2": 94
-      }
-    }
-  },
-  "konsensus_sama_a1": {
-    "all": [
-      269,
-      300
-    ],
-    "photo": [
-      252,
-      281
-    ]
-  },
-  "sengketa": {
-    "all": 53,
-    "photo": 49
+  "sensitivitas": {
+   "human": {
+    "acc": 0.8233333333333334,
+    "kappa": 0.7320119330535472,
+    "qwk": 0.850653742110009,
+    "macro_f1": 0.8146016529351573
+   },
+   "alpha_ordinal": 0.8637991947810001,
+   "alpha_interval": 0.8501361883317047,
+   "no_prior": {
+    "acc": 0.43666666666666665,
+    "kappa": 0.0972222222222222,
+    "qwk": 0.05890804597701138,
+    "macro_f1": 0.3462437856052707
+   },
+   "prior": {
+    "acc": 0.78,
+    "kappa": 0.6547394852479599,
+    "qwk": 0.7836349331235247,
+    "macro_f1": 0.763966621834642
+   },
+   "prior_only": {
+    "acc": 0.74,
+    "kappa": 0.5935383011985409,
+    "qwk": 0.7385409941897998,
+    "macro_f1": 0.7209658815406904
+   }
   }
+ },
+ "warna": {
+  "utama": {
+   "human": {
+    "exact_pct": 0.8042704626334519,
+    "within1_pct": 1.0,
+    "mae": 0.19572953736654805,
+    "icc": 0.9528662810271478,
+    "alpha_interval": 0.9527865210146269
+   },
+   "system": {
+    "exact_pct": 0.24555160142348753,
+    "within1_pct": 0.7437722419928826,
+    "mae": 1.113879003558719,
+    "bias": 0.5800711743772242,
+    "icc": 0.6134541424939703,
+    "alpha_interval": 0.6009741961562312
+   }
+  },
+  "sensitivitas": {
+   "human": {
+    "exact_pct": 0.8066666666666666,
+    "within1_pct": 1.0,
+    "mae": 0.19333333333333333,
+    "icc": 0.9525217515098754,
+    "alpha_interval": 0.952447563933403
+   },
+   "system": {
+    "exact_pct": 0.23333333333333334,
+    "within1_pct": 0.7233333333333334,
+    "mae": 1.1766666666666667,
+    "bias": 0.67,
+    "icc": 0.5730342254364549,
+    "alpha_interval": 0.5549503511216197
+   }
+  }
+ },
+ "catatan": "Seluruh angka adalah estimasi internal; tidak ada test set berlabel eksternal."
 }

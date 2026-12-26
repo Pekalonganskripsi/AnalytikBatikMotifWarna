@@ -1,39 +1,214 @@
 {
- "models": {
-  "Regresi ordinal Gradient Boosting": {
-   "akurasi": 0.41,
-   "macro_f1": 0.34738200648481676,
-   "kappa": 0.05620134371334107,
-   "qwk": 0.08832128019695329
-  },
-  "Regresi ordinal Ridge": {
-   "akurasi": 0.4166666666666667,
-   "macro_f1": 0.29563151377261115,
-   "kappa": 0.047256097560975596,
-   "qwk": 0.04901243599122174
-  },
-  "Random Forest (500 pohon)": {
-   "akurasi": 0.37333333333333335,
-   "macro_f1": 0.3670013467974618,
-   "kappa": 0.033915724563206684,
-   "qwk": 0.11799761620977356
-  },
-  "SVM RBF": {
-   "akurasi": 0.3466666666666667,
-   "macro_f1": 0.34538998559584283,
-   "kappa": -0.013863025036209509,
-   "qwk": 0.09000249314385433
+ "foto281": {
+  "n": 281,
+  "features": [
+   "edge_density",
+   "glcm_entropy",
+   "fractal_dimension",
+   "component_density",
+   "fft_high_ratio",
+   "warna_tebak"
+  ],
+  "embedding_dim": 512,
+  "degenerate_mode": "sedang",
+  "models": {
+   "selalu_modus": {
+    "n": 281,
+    "acc": 0.40213523131672596,
+    "macro_f1": 0.1912013536379019,
+    "kappa": 0.0,
+    "qwk": 0.0
+   },
+   "tangan_GBR_ordinal": {
+    "n": 281,
+    "acc": 0.40569395017793597,
+    "macro_f1": 0.34393994159771646,
+    "kappa": 0.045656064426909615,
+    "qwk": 0.09387018519614221,
+    "pred_dist": {
+     "sedang": 205,
+     "rumit": 46,
+     "sederhana": 30
+    }
+   },
+   "tangan_Ridge_ordinal": {
+    "n": 281,
+    "acc": 0.4412811387900356,
+    "macro_f1": 0.332554881064796,
+    "kappa": 0.0853168021230718,
+    "qwk": 0.09509376775904521,
+    "pred_dist": {
+     "sedang": 240,
+     "rumit": 26,
+     "sederhana": 15
+    }
+   },
+   "tangan_RF_500": {
+    "n": 281,
+    "acc": 0.38434163701067614,
+    "macro_f1": 0.3755469799255735,
+    "kappa": 0.042410274593231656,
+    "qwk": 0.1572787210455685,
+    "pred_dist": {
+     "sedang": 134,
+     "sederhana": 50,
+     "rumit": 97
+    }
+   },
+   "tangan_SVM_RBF": {
+    "n": 281,
+    "acc": 0.3274021352313167,
+    "macro_f1": 0.3262368316772462,
+    "kappa": -0.0598906362257523,
+    "qwk": 0.13870268384460105,
+    "pred_dist": {
+     "sedang": 151,
+     "rumit": 94,
+     "sederhana": 36
+    }
+   },
+   "CLIP_logreg_C1": {
+    "n": 281,
+    "acc": 0.5551601423487544,
+    "macro_f1": 0.5547365065352264,
+    "kappa": 0.31774920363608117,
+    "qwk": 0.4771921376351618,
+    "pred_dist": {
+     "rumit": 98,
+     "sederhana": 66,
+     "sedang": 117
+    }
+   },
+   "CLIP_linearSVM_C1": {
+    "n": 281,
+    "acc": 0.5765124555160143,
+    "macro_f1": 0.5747883779455503,
+    "kappa": 0.3518820017831531,
+    "qwk": 0.4842450020332575,
+    "pred_dist": {
+     "rumit": 87,
+     "sederhana": 72,
+     "sedang": 122
+    }
+   },
+   "CLIP_ridge": {
+    "n": 281,
+    "acc": 0.5160142348754448,
+    "macro_f1": 0.5100376872874345,
+    "kappa": 0.25040210270291474,
+    "qwk": 0.42531757996470687,
+    "pred_dist": {
+     "rumit": 81,
+     "sederhana": 60,
+     "sedang": 140
+    }
+   }
   }
  },
- "degenerate_mode": "sedang",
- "degenerate_acc": 0.4,
- "features": [
-  "edge_density",
-  "glcm_entropy",
-  "fractal_dimension",
-  "component_density",
-  "fft_high_ratio",
-  "warna_tebak"
- ],
- "n": 300
+ "all300": {
+  "n": 300,
+  "features": [
+   "edge_density",
+   "glcm_entropy",
+   "fractal_dimension",
+   "component_density",
+   "fft_high_ratio",
+   "warna_tebak"
+  ],
+  "embedding_dim": 512,
+  "degenerate_mode": "sedang",
+  "models": {
+   "selalu_modus": {
+    "n": 300,
+    "acc": 0.4,
+    "macro_f1": 0.19047619047619047,
+    "kappa": 0.0,
+    "qwk": 0.0
+   },
+   "tangan_GBR_ordinal": {
+    "n": 300,
+    "acc": 0.3933333333333333,
+    "macro_f1": 0.33217358772914324,
+    "kappa": 0.030883919062832832,
+    "qwk": 0.042232277526395356,
+    "pred_dist": {
+     "sedang": 210,
+     "rumit": 60,
+     "sederhana": 30
+    }
+   },
+   "tangan_Ridge_ordinal": {
+    "n": 300,
+    "acc": 0.43666666666666665,
+    "macro_f1": 0.3333298790601383,
+    "kappa": 0.08231972198088622,
+    "qwk": 0.1212338593974176,
+    "pred_dist": {
+     "sedang": 256,
+     "rumit": 25,
+     "sederhana": 19
+    }
+   },
+   "tangan_RF_500": {
+    "n": 300,
+    "acc": 0.3933333333333333,
+    "macro_f1": 0.38247815922234524,
+    "kappa": 0.06001446131597976,
+    "qwk": 0.11179822965927,
+    "pred_dist": {
+     "sedang": 141,
+     "rumit": 108,
+     "sederhana": 51
+    }
+   },
+   "tangan_SVM_RBF": {
+    "n": 300,
+    "acc": 0.3333333333333333,
+    "macro_f1": 0.3295096716149348,
+    "kappa": -0.04460461715240771,
+    "qwk": 0.10376743579715819,
+    "pred_dist": {
+     "rumit": 93,
+     "sedang": 165,
+     "sederhana": 42
+    }
+   },
+   "CLIP_logreg_C1": {
+    "n": 300,
+    "acc": 0.55,
+    "macro_f1": 0.5441472252495875,
+    "kappa": 0.3096747801186337,
+    "qwk": 0.43833372337935883,
+    "pred_dist": {
+     "rumit": 96,
+     "sedang": 134,
+     "sederhana": 70
+    }
+   },
+   "CLIP_linearSVM_C1": {
+    "n": 300,
+    "acc": 0.59,
+    "macro_f1": 0.5876750960416298,
+    "kappa": 0.3731525838344716,
+    "qwk": 0.48885295136883455,
+    "pred_dist": {
+     "rumit": 93,
+     "sedang": 131,
+     "sederhana": 76
+    }
+   },
+   "CLIP_ridge": {
+    "n": 300,
+    "acc": 0.5,
+    "macro_f1": 0.49570517296800015,
+    "kappa": 0.2277594728171335,
+    "qwk": 0.3921905697445972,
+    "pred_dist": {
+     "rumit": 81,
+     "sederhana": 67,
+     "sedang": 152
+    }
+   }
+  }
+ }
 }

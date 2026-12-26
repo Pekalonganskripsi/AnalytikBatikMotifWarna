@@ -4,7 +4,7 @@ Pendekatan: computer vision deterministik (tanpa training) menggunakan
 numpy + scipy + Pillow saja, agar ringan di server ARM tanpa GPU.
 
 Output bersifat *saran*: setiap hasil menyertakan skor, subskor, dan
-tingkat keyakinan supaya pengguna tetap bisa mengoreksi.
+tingkat keyakinan.
 
 Versi algoritma: lihat ALGORITHM_VERSION. Ambang batas ada di DEFAULTS
 dan sengaja dikumpulkan di satu tempat untuk memudahkan kalibrasi.
@@ -12,9 +12,7 @@ dan sengaja dikumpulkan di satu tempat untuk memudahkan kalibrasi.
 
 from __future__ import annotations
 
-import json
 import math
-import os
 import time
 from dataclasses import dataclass
 from typing import Any
@@ -23,7 +21,7 @@ import numpy as np
 from PIL import Image, ImageFilter, ImageOps
 from scipy import ndimage
 
-ALGORITHM_VERSION = "cv-0.3.0"
+ALGORITHM_VERSION = "cv-0.4.0"
 
 DEFAULTS: dict[str, Any] = {
     # Ukuran kerja (piksel sisi terpanjang). Kecil = cepat, cukup untuk metrik global.
@@ -31,19 +29,17 @@ DEFAULTS: dict[str, Any] = {
     "color_size": 192,
     "glcm_levels": 32,
     "glcm_distance": 1,
-    # Warna
+    # Warna (pipeline cv-0.4.0: CIELAB, CIEDE2000, segmentasi kain/latar)
     "kmeans_k": 10,
-    "kmeans_iters": 20,
-    "merge_delta_e": 12.0,
-    "merge_hue_tol": 15.0,
-    "merge_hue_chroma_min": 10.0,
+    "kmeans_iters": 15,
+    "color_fit_pixels": 6000,
+    "merge_ciede2000": 15.0,
     "min_area_frac": 0.015,
     "max_colors": 20,
-    "background_min_l": 70.0,
-    "background_max_chroma": 14.0,
+    "bg_min_l": 75.0,
+    "bg_max_chroma": 12.0,
     "flatten_light": True,
     "color_median": 3,
-    "color_lightness_weight": 0.30,
     # Klasifikasi kerumitan
     "thresholds": {"sederhana": 35.0, "sedang": 68.0},
     "weights": {"garis": 0.32, "tekstur": 0.28, "bentuk": 0.22, "frekuensi": 0.18},
@@ -169,235 +165,217 @@ def assess_quality(img: Image.Image, work_size: int) -> dict[str, Any]:
 # ---------------------------------------------------------------- warna
 
 
-def _kmeans(x: np.ndarray, k: int, iters: int, seed: int) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """K-means sederhana dengan inisialisasi k-means++ deterministik."""
+def ciede2000(lab1: np.ndarray, lab2: np.ndarray) -> np.ndarray:
+    """Jarak warna CIEDE2000 (Sharma et al., 2005) vektor numpy."""
+    L1, a1, b1 = lab1[..., 0], lab1[..., 1], lab1[..., 2]
+    L2, a2, b2 = lab2[..., 0], lab2[..., 1], lab2[..., 2]
+    C1 = np.hypot(a1, b1)
+    C2 = np.hypot(a2, b2)
+    Cbar = (C1 + C2) / 2.0
+    G = 0.5 * (1 - np.sqrt(Cbar ** 7 / (Cbar ** 7 + 25.0 ** 7)))
+    a1p = (1 + G) * a1
+    a2p = (1 + G) * a2
+    C1p = np.hypot(a1p, b1)
+    C2p = np.hypot(a2p, b2)
+    h1p = np.degrees(np.arctan2(b1, a1p)) % 360.0
+    h2p = np.degrees(np.arctan2(b2, a2p)) % 360.0
+    dLp = L2 - L1
+    dCp = C2p - C1p
+    dhp = h2p - h1p
+    dhp = np.where(dhp > 180, dhp - 360, np.where(dhp < -180, dhp + 360, dhp))
+    dhp = np.where((C1p * C2p) == 0, 0.0, dhp)
+    dHp = 2 * np.sqrt(C1p * C2p) * np.sin(np.radians(dhp) / 2.0)
+    Lbarp = (L1 + L2) / 2.0
+    Cbarp = (C1p + C2p) / 2.0
+    hsum = h1p + h2p
+    hdiff = np.abs(h1p - h2p)
+    hbarp = np.where((C1p * C2p) == 0, hsum,
+                     np.where(hdiff <= 180, hsum / 2.0,
+                              np.where(hsum < 360, (hsum + 360) / 2.0,
+                                       (hsum - 360) / 2.0)))
+    T = (1 - 0.17 * np.cos(np.radians(hbarp - 30))
+         + 0.24 * np.cos(np.radians(2 * hbarp))
+         + 0.32 * np.cos(np.radians(3 * hbarp + 6))
+         - 0.20 * np.cos(np.radians(4 * hbarp - 63)))
+    dtheta = 30 * np.exp(-(((hbarp - 275) / 25.0) ** 2))
+    RC = 2 * np.sqrt(Cbarp ** 7 / (Cbarp ** 7 + 25.0 ** 7))
+    SL = 1 + (0.015 * (Lbarp - 50) ** 2) / np.sqrt(20 + (Lbarp - 50) ** 2)
+    SC = 1 + 0.045 * Cbarp
+    SH = 1 + 0.015 * Cbarp * T
+    RT = -np.sin(np.radians(2 * dtheta)) * RC
+    termL = dLp / SL
+    termC = dCp / SC
+    termH = dHp / SH
+    return np.sqrt(np.maximum(0.0, termL ** 2 + termC ** 2 + termH ** 2
+                              + RT * termC * termH))
+
+
+def segment_cloth(grid_lab: np.ndarray, bg_min_l: float, bg_max_chroma: float):
+    """Pisahkan latar terang-netral yang terhubung ke tepi citra dari kain."""
+    L, a, b = grid_lab[..., 0], grid_lab[..., 1], grid_lab[..., 2]
+    C = np.hypot(a, b)
+    bright_neutral = (L >= bg_min_l) & (C <= bg_max_chroma)
+    lbl, _ = ndimage.label(bright_neutral)
+    border_labels = set(np.unique(np.concatenate([
+        lbl[0, :], lbl[-1, :], lbl[:, 0], lbl[:, -1]])))
+    border_labels.discard(0)
+    ext_bg = np.isin(lbl, list(border_labels)) if border_labels else np.zeros_like(bright_neutral)
+    cloth = ~ext_bg
+    if float(cloth.mean()) < 0.15:
+        cloth = np.ones_like(cloth, dtype=bool)
+        ext_bg = np.zeros_like(cloth, dtype=bool)
+    return cloth, ext_bg
+
+
+def _kmeans_fit_predict(
+    x_fit: np.ndarray, x_all: np.ndarray, k: int, iters: int, seed: int
+) -> tuple[np.ndarray, np.ndarray]:
+    """K-means++ deterministik pada subsampel, lalu tetapkan semua piksel kain."""
     rng = np.random.default_rng(seed)
-    centers = [x[rng.integers(len(x))].copy()]
-    d2 = ((x - centers[0]) ** 2).sum(axis=1)
+    centers = [x_fit[rng.integers(len(x_fit))].copy()]
+    d2 = ((x_fit - centers[0]) ** 2).sum(axis=1)
     for _ in range(1, k):
         total = float(d2.sum())
         if total <= 1e-9:
-            centers.append(x[rng.integers(len(x))].copy())
+            centers.append(x_fit[rng.integers(len(x_fit))].copy())
             continue
-        idx = int(rng.choice(len(x), p=(d2 / total)))
-        centers.append(x[idx].copy())
-        d2 = np.minimum(d2, ((x - centers[-1]) ** 2).sum(axis=1))
+        idx = int(rng.choice(len(x_fit), p=d2 / total))
+        centers.append(x_fit[idx].copy())
+        d2 = np.minimum(d2, ((x_fit - centers[-1]) ** 2).sum(axis=1))
     c = np.asarray(centers, dtype=np.float32)
-
-    labels = np.zeros(len(x), dtype=np.int32)
-    x_sq = (x * x).sum(axis=1)[:, None]
     for _ in range(iters):
-        # ||x-c||^2 = ||x||^2 - 2x.c + ||c||^2  (pakai matmul, jauh lebih cepat)
-        dist = x_sq - 2.0 * (x @ c.T) + (c * c).sum(axis=1)[None, :]
-        new_labels = dist.argmin(axis=1)
+        dist = ((x_fit[:, None, :] - c[None, :, :]) ** 2).sum(-1)
+        lb = dist.argmin(axis=1)
         new_c = c.copy()
         for j in range(k):
-            member = new_labels == j
+            member = lb == j
             if member.any():
-                new_c[j] = x[member].mean(axis=0)
-        if np.allclose(new_c, c, atol=1e-2):
-            labels = new_labels
+                new_c[j] = x_fit[member].mean(axis=0)
+        if np.allclose(new_c, c, atol=1e-3):
             c = new_c
             break
-        labels, c = new_labels, new_c
+        c = new_c
+    labels = np.zeros(len(x_all), dtype=np.int32)
+    for start in range(0, len(x_all), 20000):
+        chunk = x_all[start:start + 20000]
+        labels[start:start + 20000] = (
+            (chunk[:, None, :] - c[None, :, :]) ** 2
+        ).sum(-1).argmin(axis=1)
+    return c, labels
+
+
+def _cluster_stats(
+    labels: np.ndarray, lab: np.ndarray, rgb: np.ndarray, k: int
+):
     counts = np.bincount(labels, minlength=k).astype(np.float64)
-    return c, labels, counts
+    clab = np.zeros((k, 3), dtype=np.float32)
+    crgb = np.zeros((k, 3), dtype=np.float32)
+    for j in range(k):
+        member = labels == j
+        if member.any():
+            clab[j] = lab[member].mean(axis=0)
+            crgb[j] = rgb[member].mean(axis=0)
+    return clab, crgb, counts
 
 
-def _merge_clusters(
-    space: np.ndarray, lab: np.ndarray, rgb: np.ndarray, counts: np.ndarray, threshold: float
-) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
-    """Gabungkan cluster yang jaraknya di bawah threshold (di ruang `space`)."""
-    space = space.copy()
+def _merge_clusters_ciede2000(
+    lab: np.ndarray, rgb: np.ndarray, counts: np.ndarray, threshold: float
+):
+    """Gabungkan pusat klaster dengan CIEDE2000 <= threshold (rata-rata berbobot)."""
     lab = lab.copy()
     rgb = rgb.copy()
-    counts = counts.copy()
-    while len(space) > 2:
-        diff = space[:, None, :] - space[None, :, :]
-        dist = np.sqrt((diff ** 2).sum(axis=2))
-        np.fill_diagonal(dist, np.inf)
-        i, j = np.unravel_index(np.argmin(dist), dist.shape)
-        if dist[i, j] > threshold:
+    counts = counts.astype(np.float64).copy()
+    keep = counts > 0
+    lab, rgb, counts = lab[keep], rgb[keep], counts[keep]
+    while len(lab) > 1:
+        d = ciede2000(lab[:, None, :], lab[None, :, :])
+        np.fill_diagonal(d, np.inf)
+        i, j = np.unravel_index(int(np.argmin(d)), d.shape)
+        if float(d[i, j]) > threshold:
             break
         total = counts[i] + counts[j]
         if total <= 0:
             break
-        space[i] = (space[i] * counts[i] + space[j] * counts[j]) / total
         lab[i] = (lab[i] * counts[i] + lab[j] * counts[j]) / total
         rgb[i] = (rgb[i] * counts[i] + rgb[j] * counts[j]) / total
         counts[i] = total
-        space = np.delete(space, j, axis=0)
-        lab = np.delete(lab, j, axis=0)
-        rgb = np.delete(rgb, j, axis=0)
-        counts = np.delete(counts, j, axis=0)
-    return space, lab, rgb, counts
-
-
-def _merge_by_hue(
-    space: np.ndarray,
-    lab: np.ndarray,
-    rgb: np.ndarray,
-    counts: np.ndarray,
-    hue_tol: float,
-    chroma_min: float,
-) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
-    """Gabungkan cluster yang hue-nya berdekatan (beda hanya gelap/terang).
-
-    Pewarna batik dihitung sebagai jenis warna, bukan gradasi bayangan/ketebalan,
-    sehingga dua cluster dengan hue hampir sama dianggap satu warna.
-    Warna netral (kroma rendah, mis. hitam/putih kain) tidak ikut digabung.
-    """
-    space = space.copy()
-    lab = lab.copy()
-    rgb = rgb.copy()
-    counts = counts.copy()
-
-    def hue(c: np.ndarray) -> float:
-        return math.degrees(math.atan2(float(c[2]), float(c[1]))) % 360.0
-
-    while len(space) > 2:
-        chroma = np.hypot(lab[:, 1], lab[:, 2])
-        best = (math.inf, -1, -1)
-        for i in range(len(space)):
-            if chroma[i] < chroma_min:
-                continue
-            for j in range(i + 1, len(space)):
-                if chroma[j] < chroma_min:
-                    continue
-                d = abs(hue(lab[i]) - hue(lab[j])) % 360.0
-                d = min(d, 360.0 - d)
-                if d < best[0]:
-                    best = (d, i, j)
-        if best[1] < 0 or best[0] > hue_tol:
-            break
-        d, i, j = best
-        total = counts[i] + counts[j]
-        if total <= 0:
-            break
-        space[i] = (space[i] * counts[i] + space[j] * counts[j]) / total
-        lab[i] = (lab[i] * counts[i] + lab[j] * counts[j]) / total
-        rgb[i] = (rgb[i] * counts[i] + rgb[j] * counts[j]) / total
-        counts[i] = total
-        space = np.delete(space, j, axis=0)
-        lab = np.delete(lab, j, axis=0)
-        rgb = np.delete(rgb, j, axis=0)
-        counts = np.delete(counts, j, axis=0)
-    return space, lab, rgb, counts
+        idx = [t for t in range(len(counts)) if t != j]
+        lab, rgb, counts = lab[idx], rgb[idx], counts[idx]
+    return lab, rgb, counts
 
 
 def analyze_colors(img: Image.Image, cfg: dict[str, Any], seed: int = 7) -> dict[str, Any]:
+    """Estimasi jumlah warna pewarna: CIELAB, CIEDE2000, segmentasi kain/latar."""
     small = _resize(img, cfg["color_size"])
-    # Median filter meredam noise sensor dan bintik kecil, tetapi bisa
-    # menghilangkan garis tipis. 0 = mati.
     if cfg.get("color_median"):
         small = small.filter(ImageFilter.MedianFilter(int(cfg["color_median"])))
     arr = np.asarray(small, dtype=np.float32) / 255.0
-    flat = arr.reshape(-1, 3)
-    # subsample agar konsisten dan cepat
-    step = max(1, len(flat) // (cfg["color_size"] ** 2))
-    flat = flat[::step]
-    lab = srgb_to_lab(flat)
+    grid_lab = srgb_to_lab(arr)
+    lab = grid_lab.copy()
     if cfg.get("flatten_light"):
-        # Kurangi gradasi pencahayaan/bayangan: L dikurangi komponen L yang halus.
-        grid = srgb_to_lab(arr)
-        light = ndimage.gaussian_filter(grid[..., 0], sigma=cfg["color_size"] / 8.0)
-        offset = float(np.median(grid[..., 0]))
-        lab[:, 0] = np.clip(lab[:, 0] - light.reshape(-1)[::step] + offset, 0.0, 100.0)
+        light = ndimage.gaussian_filter(grid_lab[..., 0], sigma=cfg["color_size"] / 8.0)
+        offset = float(np.median(grid_lab[..., 0]))
+        lab[..., 0] = np.clip(grid_lab[..., 0] - light + offset, 0.0, 100.0)
 
-    # Pengelompokan dilakukan pada (a, b, L*0.3): hue/kroma dominan, terang-gelap
-    # hanya berpengaruh kecil, sehingga bayangan kain tidak dihitung sebagai warna baru.
-    weight = float(cfg["color_lightness_weight"])
-    space = np.stack([lab[:, 1], lab[:, 2], (lab[:, 0] - 50.0) * weight], axis=1).astype(np.float32)
-
-    k = min(cfg["kmeans_k"], max(2, len(flat) // 8))
-    centers_space, labels, counts = _kmeans(space, k, cfg["kmeans_iters"], seed)
-
-    centers_lab = np.zeros((len(centers_space), 3), dtype=np.float32)
-    centers_rgb = np.zeros((len(centers_space), 3), dtype=np.float32)
-    for j in range(len(centers_space)):
-        member = labels == j
-        if member.any():
-            centers_lab[j] = lab[member].mean(axis=0)
-            centers_rgb[j] = flat[member].mean(axis=0)
-
-    centers_space, centers_lab, centers_rgb, counts = _merge_clusters(
-        centers_space, centers_lab, centers_rgb, counts, cfg["merge_delta_e"]
+    cloth, ext_bg = segment_cloth(grid_lab, cfg["bg_min_l"], cfg["bg_max_chroma"])
+    rgb_all = arr.reshape(-1, 3)
+    lab_all = lab.reshape(-1, 3)
+    cloth_idx = np.flatnonzero(cloth.reshape(-1))
+    rng = np.random.default_rng(seed)
+    # Stream RNG yang sama dipakai untuk subsampel ablasi seluruh piksel dan
+    # pipeline kain, sehingga kedua jalur dapat dibandingkan secara deterministik.
+    _ = rng.choice(len(lab_all), size=min(int(cfg["color_fit_pixels"]), len(lab_all)), replace=False)
+    fit_idx = rng.choice(
+        cloth_idx, size=min(int(cfg["color_fit_pixels"]), len(cloth_idx)), replace=False
     )
-    # Gabung lagi berdasarkan hue: pewarna sama yang tampak lebih gelap/terang
-    # karena lipatan atau ketebalan canting tetap dihitung satu warna.
-    centers_space, centers_lab, centers_rgb, counts = _merge_by_hue(
-        centers_space,
-        centers_lab,
-        centers_rgb,
-        counts,
-        cfg["merge_hue_tol"],
-        cfg["merge_hue_chroma_min"],
+    lab_cloth = lab_all[cloth_idx]
+    rgb_cloth = rgb_all[cloth_idx]
+    _, labels = _kmeans_fit_predict(
+        lab_all[fit_idx], lab_cloth, int(cfg["kmeans_k"]), int(cfg["kmeans_iters"]), seed
+    )
+    clab, crgb, counts = _cluster_stats(labels, lab_cloth, rgb_cloth, int(cfg["kmeans_k"]))
+    clab, crgb, counts = _merge_clusters_ciede2000(
+        clab, crgb, counts, float(cfg["merge_ciede2000"])
     )
 
-    total = float(counts.sum()) or 1.0
-    frac = counts / total
+    frac = counts / (counts.sum() or 1.0)
+    keep = frac >= float(cfg["min_area_frac"])
+    if not keep.any():
+        keep[int(np.argmax(frac))] = True
+    clab, crgb, frac = clab[keep], crgb[keep], frac[keep]
+    is_bg = (clab[:, 0] >= float(cfg["bg_min_l"])) & (
+        np.hypot(clab[:, 1], clab[:, 2]) <= float(cfg["bg_max_chroma"])
+    )
+    if bool(is_bg.all()):
+        is_bg[int(np.argmax(frac))] = False
+
     order = np.argsort(-frac)
-    centers_space = centers_space[order]
-    centers_lab, centers_rgb, frac = centers_lab[order], centers_rgb[order], frac[order]
-
-    # Batasi jumlah warna maksimum: gabungkan yang terkecil ke tetangga terdekat.
-    while len(frac) > cfg["max_colors"]:
-        dist = np.sqrt(((centers_space[:, None, :] - centers_space[None, :, :]) ** 2).sum(-1))
-        np.fill_diagonal(dist, np.inf)
-        i, j = np.unravel_index(np.argmin(dist), dist.shape)
-        total_frac = frac[i] + frac[j]
-        for arr_ in (centers_space, centers_lab, centers_rgb):
-            arr_[i] = (arr_[i] * frac[i] + arr_[j] * frac[j]) / total_frac
-        frac[i] = total_frac
-        keep = [idx for idx in range(len(frac)) if idx != j]
-        centers_space, centers_lab, centers_rgb, frac = (
-            centers_space[keep],
-            centers_lab[keep],
-            centers_rgb[keep],
-            frac[keep],
-        )
-
-    kept = frac >= cfg["min_area_frac"]
-    if kept.sum() < 1:
-        kept[int(np.argmax(frac))] = True
-
     palette = []
-    for lab_c, rgb_c, f, ok in zip(centers_lab, centers_rgb, frac, kept):
-        if not ok:
-            continue
-        r, g, b = (int(round(float(v) * 255.0)) for v in rgb_c)
-        is_bg = (
-            float(lab_c[0]) >= cfg["background_min_l"]
-            and math.hypot(float(lab_c[1]), float(lab_c[2])) <= cfg["background_max_chroma"]
-        )
-        palette.append(
-            {
-                "hex": f"#{r:02x}{g:02x}{b:02x}",
-                "rgb": [r, g, b],
-                "percent": round(float(f) * 100.0, 1),
-                "is_background": bool(is_bg),
-            }
-        )
-
-    # Pemisahan warna minimum (di bidang a-b) -> indikator palet mudah dipisahkan.
-    kept_lab = [c for c, ok in zip(centers_lab, kept) if ok]
+    for j in order:
+        r, g, b = (int(round(float(v) * 255.0)) for v in crgb[j])
+        palette.append({
+            "hex": f"#{r:02x}{g:02x}{b:02x}",
+            "rgb": [r, g, b],
+            "percent": round(float(frac[j]) * 100.0, 1),
+            "L": round(float(clab[j, 0]), 1),
+            "is_background": bool(is_bg[j]),
+        })
+    count = int((~is_bg).sum())
     sep = math.inf
-    for a in range(len(kept_lab)):
-        for b in range(a + 1, len(kept_lab)):
-            sep = min(sep, math.hypot(float(kept_lab[a][1] - kept_lab[b][1]), float(kept_lab[a][2] - kept_lab[b][2])))
+    bg_lab = clab[~is_bg]
+    for a in range(len(bg_lab)):
+        for b in range(a + 1, len(bg_lab)):
+            sep = min(sep, float(ciede2000(bg_lab[a], bg_lab[b])))
     if not math.isfinite(sep):
         sep = 0.0
-
-    non_bg = [p for p in palette if not p["is_background"]]
-    count_all = len(palette)
-    count_fg = len(non_bg) if non_bg else count_all
-    coverage = float(sum(p["percent"] for p in palette)) / 100.0
+    coverage = float(sum(p["percent"] for p in palette if not p["is_background"])) / 100.0
     confidence = _clamp(0.42 + 0.30 * coverage + 0.02 * max(0.0, sep - 8.0), 0.30, 0.95)
-
     return {
-        "count": count_all,
-        "count_excluding_background": count_fg,
+        "count": count,
+        "count_all": len(palette),
         "palette": palette,
+        "seg_bg_frac": round(float(ext_bg.mean()), 4),
+        "seg_cloth_frac": round(float(cloth.mean()), 4),
         "delta_e_min": round(sep, 2),
         "coverage": round(coverage, 3),
         "confidence": round(confidence, 3),
@@ -572,66 +550,31 @@ def analyze_motif(img: Image.Image, cfg: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def _profiles_path() -> str:
-    return os.path.join(os.path.dirname(os.path.abspath(__file__)), "motif_profiles.json")
-
-
-_PROFILE_CACHE: dict[str, Any] | None = None
-
-
-def load_motif_profiles() -> dict[str, Any]:
-    """Tabel profil motif hasil kalibrasi (opsional).
-
-    Bila berkas tidak ada, aplikasi tetap berjalan dengan ambang global.
-    """
-    global _PROFILE_CACHE
-    if _PROFILE_CACHE is None:
-        try:
-            with open(_profiles_path(), "r", encoding="utf-8") as handle:
-                _PROFILE_CACHE = json.load(handle)
-        except (OSError, ValueError):
-            _PROFILE_CACHE = {"version": 0, "weight": 0.0, "kelas": ["sederhana", "sedang", "rumit"], "profiles": {}}
-    return _PROFILE_CACHE
-
-
-def classify_with_profile(score: float, motif: str | None) -> dict[str, Any] | None:
-    """Kelas kerumitan memakai profil jenis motif (bila tersedia)."""
-    if not motif:
-        return None
-    data = load_motif_profiles()
-    profile = (data.get("profiles") or {}).get(motif)
-    if not profile:
-        return None
-    weight = float(data.get("weight", 0.1))
-    sd = float(profile.get("sd") or 1.0)
-    z = (score - float(profile["mean"])) / sd if sd > 0 else 0.0
-    raw = float(profile["base"]) + weight * z
-    index = int(min(2, max(0, round(raw))))
-    return {
-        "kelas_index": index,
-        "kelas": data["kelas"][index],
-        "motif": motif,
-        "motif_nama": profile.get("nama", motif),
-        "base": round(float(profile["base"]), 3),
-        "z": round(z, 2),
-        "nilai": round(raw, 3),
-        "n": int(profile.get("n", 0)),
-        "distribusi": profile.get("distribusi", {}),
-    }
-
-
-# ---------------------------------------------------------------- orkestrasi
-
-
 def analyze_image(
-    path: str, cfg: dict[str, Any] | None = None, motif: str | None = None
+    path: str, cfg: dict[str, Any] | None = None
 ) -> dict[str, Any]:
     cfg = {**DEFAULTS, **(cfg or {})}
     started = time.perf_counter()
-    img = load_image(path, cfg["work_size"])
-    quality = assess_quality(img, cfg["work_size"])
-    result_motif = analyze_motif(img, cfg)
-    colors = analyze_colors(img, cfg, seed=7)
+    raw = Image.open(path)
+    try:
+        raw.draft("RGB", (max(cfg["work_size"], cfg["color_size"]), max(cfg["work_size"], cfg["color_size"])))
+    except Exception:
+        pass
+    img = ImageOps.exif_transpose(raw)
+    if img.mode in ("RGBA", "LA", "P"):
+        img = img.convert("RGBA")
+        bg = Image.new("RGB", img.size, (255, 255, 255))
+        bg.paste(img, mask=img.split()[-1])
+        img = bg
+    else:
+        img = img.convert("RGB")
+    quality_img = _resize(img, max(cfg["work_size"], cfg["color_size"]))
+    quality = assess_quality(quality_img, cfg["work_size"])
+    # Analisis motif dan warna memakai citra asli (resolusi masing-masing diatur internal)
+    # agar deterministik dan konsisten dengan evaluasi data 300 citra.
+    original = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+    result_motif = analyze_motif(original, cfg)
+    colors = analyze_colors(original, cfg, seed=7)
 
     # Keyakinan gabungan: kualitas foto membatasi keyakinan kedua metrik.
     q = quality["score"]
@@ -640,26 +583,9 @@ def analyze_image(
     if not result_motif["detected"]:
         quality["warnings"].append("Motif tidak terdeteksi; pastikan kain memenuhi frame foto.")
 
-    # Kelas dari ambang global (dipakai bila jenis motif tidak dipilih).
+    # Kelas memakai ambang global; prior motif adalah informasi label eksternal
+    # yang hanya dipakai dalam evaluasi, bukan fitur analyzer.
     result_motif["kelas_global"] = result_motif["kelas"]
-    result_motif["motif_dipakai"] = None
-    classified = classify_with_profile(result_motif["score"], motif)
-    if classified:
-        result_motif["kelas"] = classified["kelas"]
-        result_motif["kelas_index"] = classified["kelas_index"]
-        result_motif["motif_dipakai"] = {
-            "slug": classified["motif"],
-            "nama": classified["motif_nama"],
-            "base": classified["base"],
-            "z": classified["z"],
-            "n": classified["n"],
-        }
-        # Profil motif membuat hasil lebih dapat diandalkan, tetapi foto yang
-        # menyimpang jauh dari pola motifnya tetap menurunkan keyakinan.
-        spread = max(0.15, 1.0 - min(1.0, abs(classified["z"]) / 2.5))
-        result_motif["confidence"] = round(
-            _clamp(0.55 + 0.4 * result_motif["confidence"] * spread, 0.3, 0.95), 3
-        )
 
     return {
         "ok": True,

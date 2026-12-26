@@ -3,3 +3,4 @@ openpyxl>=3.1
 scipy>=1.10
 Pillow>=10.0
 scikit-learn>=1.3
+# Opsional untuk code/extract_clip.py: onnxruntime>=1.16

@@ -3,6 +3,7 @@
   "motif": "betawi",
   "nomor": 1,
   "file": "betawi 1 sederhana orange hijau biru merah putih.jpg",
+  "kategori": "foto",
   "edge_density": 0.3711,
   "glcm_entropy": 6.873,
   "fractal_dimension": 1.751,
@@ -11,13 +12,15 @@
   "lbp_entropy": 0.8319,
   "skor": 56.7,
   "kelas": "sedang",
-  "warna_tebak": 8,
-  "warna_tanpa_dasar": 8
+  "confidence_motif": 0.37,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "betawi",
   "nomor": 10,
   "file": "betawi 10 sedang hitam kuning merah putih cokelay orange.jpg",
+  "kategori": "foto",
   "edge_density": 0.463,
   "glcm_entropy": 7.534,
   "fractal_dimension": 1.829,
@@ -26,13 +29,15 @@
   "lbp_entropy": 0.7965,
   "skor": 66.3,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.328,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "betawi",
   "nomor": 11,
   "file": "betawi 11 sedang hitam merah kuning pink putih.jpg",
+  "kategori": "digital",
   "edge_density": 0.1941,
   "glcm_entropy": 5.726,
   "fractal_dimension": 1.609,
@@ -41,13 +46,15 @@
   "lbp_entropy": 0.8046,
   "skor": 35.2,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.537,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "betawi",
   "nomor": 12,
   "file": "betawi 12 sedang merah kuning putih.jpg",
+  "kategori": "digital",
   "edge_density": 0.2378,
   "glcm_entropy": 5.488,
   "fractal_dimension": 1.605,
@@ -56,13 +63,15 @@
   "lbp_entropy": 0.7853,
   "skor": 41.8,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.498,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "betawi",
   "nomor": 13,
   "file": "betawi 13 sederhana biru)muda hitam kuning putih.jpg",
+  "kategori": "foto",
   "edge_density": 0.2286,
   "glcm_entropy": 6.616,
   "fractal_dimension": 1.655,
@@ -71,6 +80,7 @@
   "lbp_entropy": 0.8332,
   "skor": 49.1,
   "kelas": "sedang",
+  "confidence_motif": 0.389,
   "warna_tebak": 4,
   "warna_tanpa_dasar": 4
  },
@@ -78,21 +88,24 @@
   "motif": "betawi",
   "nomor": 14,
   "file": "betawi 14 sedang hitam putih biru kuning.jpg",
+  "kategori": "foto",
   "edge_density": 0.3882,
-  "glcm_entropy": 7.896,
+  "glcm_entropy": 7.883,
   "fractal_dimension": 1.801,
   "component_density": 23.44,
-  "fft_high_ratio": 0.1783,
-  "lbp_entropy": 0.8527,
-  "skor": 59.9,
+  "fft_high_ratio": 0.1767,
+  "lbp_entropy": 0.8517,
+  "skor": 59.8,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.364,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "betawi",
   "nomor": 15,
   "file": "betawi 15 sedang bitu_tua orange hijau putih.jpg",
+  "kategori": "foto",
   "edge_density": 0.3818,
   "glcm_entropy": 7.743,
   "fractal_dimension": 1.806,
@@ -101,13 +114,15 @@
   "lbp_entropy": 0.821,
   "skor": 68.6,
   "kelas": "rumit",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "betawi",
   "nomor": 2,
   "file": "betawi 2 sederhana kuning biru merah putih.jpeg",
+  "kategori": "digital",
   "edge_density": 0.3747,
   "glcm_entropy": 6.371,
   "fractal_dimension": 1.783,
@@ -116,13 +131,15 @@
   "lbp_entropy": 0.786,
   "skor": 56.9,
   "kelas": "sedang",
-  "warna_tebak": 7,
-  "warna_tanpa_dasar": 7
+  "confidence_motif": 0.466,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "betawi",
   "nomor": 3,
   "file": "betawi 3 sederhana biru_muda ung_tua putih.jpg",
+  "kategori": "foto",
   "edge_density": 0.3047,
   "glcm_entropy": 7.103,
   "fractal_dimension": 1.684,
@@ -131,13 +148,15 @@
   "lbp_entropy": 0.8298,
   "skor": 55.0,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.463,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "betawi",
   "nomor": 4,
   "file": "betawi 4 sederhana kuning merah hitam putih.jpg",
+  "kategori": "foto",
   "edge_density": 0.337,
   "glcm_entropy": 8.095,
   "fractal_dimension": 1.768,
@@ -146,13 +165,15 @@
   "lbp_entropy": 0.8608,
   "skor": 56.6,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.346,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "betawi",
   "nomor": 5,
   "file": "betawi 5 sedang orange merah putih hitam.jpg",
+  "kategori": "foto",
   "edge_density": 0.469,
   "glcm_entropy": 7.893,
   "fractal_dimension": 1.816,
@@ -161,13 +182,15 @@
   "lbp_entropy": 0.8296,
   "skor": 68.4,
   "kelas": "rumit",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.358,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "betawi",
   "nomor": 6,
   "file": "betawi 6 sedang orange jingga kuning hijau biru putih biru_tua.jpg",
+  "kategori": "foto",
   "edge_density": 0.5259,
   "glcm_entropy": 6.672,
   "fractal_dimension": 1.833,
@@ -176,13 +199,15 @@
   "lbp_entropy": 0.852,
   "skor": 68.9,
   "kelas": "rumit",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.494,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "betawi",
   "nomor": 7,
   "file": "betawi 7 sederhana kuning merah biru_muda Biru_tua putih.jpg",
+  "kategori": "foto",
   "edge_density": 0.2851,
   "glcm_entropy": 7.001,
   "fractal_dimension": 1.7,
@@ -191,13 +216,15 @@
   "lbp_entropy": 0.7851,
   "skor": 49.6,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.436,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "betawi",
   "nomor": 8,
   "file": "betawi 8 sedang hitam merah putih.jpg",
+  "kategori": "foto",
   "edge_density": 0.5249,
   "glcm_entropy": 6.849,
   "fractal_dimension": 1.811,
@@ -206,13 +233,15 @@
   "lbp_entropy": 0.8298,
   "skor": 69.7,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.505,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "betawi",
   "nomor": 9,
   "file": "betawi 9 sederhana biru_muda hitam putih Biru_tua cokelat.jpg",
+  "kategori": "foto",
   "edge_density": 0.3041,
   "glcm_entropy": 6.87,
   "fractal_dimension": 1.681,
@@ -221,13 +250,15 @@
   "lbp_entropy": 0.863,
   "skor": 57.2,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.364,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "bokorkencono",
   "nomor": 1,
   "file": "bokor_kencono 1 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4731,
   "glcm_entropy": 6.979,
   "fractal_dimension": 1.862,
@@ -236,13 +267,15 @@
   "lbp_entropy": 0.765,
   "skor": 63.7,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "bokorkencono",
   "nomor": 10,
   "file": "bokor_kencono 10 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.3069,
   "glcm_entropy": 7.53,
   "fractal_dimension": 1.741,
@@ -251,6 +284,7 @@
   "lbp_entropy": 0.8019,
   "skor": 60.9,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -258,6 +292,7 @@
   "motif": "bokorkencono",
   "nomor": 11,
   "file": "bokor_kencono 11 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4063,
   "glcm_entropy": 7.271,
   "fractal_dimension": 1.837,
@@ -266,6 +301,7 @@
   "lbp_entropy": 0.8023,
   "skor": 66.3,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -273,6 +309,7 @@
   "motif": "bokorkencono",
   "nomor": 12,
   "file": "bokor_kencono 12 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.3818,
   "glcm_entropy": 7.645,
   "fractal_dimension": 1.817,
@@ -281,13 +318,15 @@
   "lbp_entropy": 0.8111,
   "skor": 65.7,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.328,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "bokorkencono",
   "nomor": 13,
   "file": "bokor_kencono 13 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4697,
   "glcm_entropy": 6.981,
   "fractal_dimension": 1.853,
@@ -296,6 +335,7 @@
   "lbp_entropy": 0.7486,
   "skor": 64.6,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 4,
   "warna_tanpa_dasar": 4
  },
@@ -303,6 +343,7 @@
   "motif": "bokorkencono",
   "nomor": 14,
   "file": "bokor_kencono 14 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4755,
   "glcm_entropy": 8.723,
   "fractal_dimension": 1.886,
@@ -311,6 +352,7 @@
   "lbp_entropy": 0.8465,
   "skor": 71.6,
   "kelas": "rumit",
+  "confidence_motif": 0.351,
   "warna_tebak": 4,
   "warna_tanpa_dasar": 4
  },
@@ -318,6 +360,7 @@
   "motif": "bokorkencono",
   "nomor": 15,
   "file": "bokor_kencono 15 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4853,
   "glcm_entropy": 8.506,
   "fractal_dimension": 1.885,
@@ -326,13 +369,15 @@
   "lbp_entropy": 0.8192,
   "skor": 71.8,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "bokorkencono",
   "nomor": 2,
   "file": "bokor_kencono 2 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3417,
   "glcm_entropy": 6.994,
   "fractal_dimension": 1.771,
@@ -341,13 +386,15 @@
   "lbp_entropy": 0.8066,
   "skor": 63.0,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "bokorkencono",
   "nomor": 3,
   "file": "bokor_kencono 3 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4859,
   "glcm_entropy": 7.572,
   "fractal_dimension": 1.866,
@@ -356,13 +403,15 @@
   "lbp_entropy": 0.8055,
   "skor": 67.9,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "bokorkencono",
   "nomor": 4,
   "file": "bokor_kencono 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5247,
   "glcm_entropy": 8.822,
   "fractal_dimension": 1.902,
@@ -371,13 +420,15 @@
   "lbp_entropy": 0.864,
   "skor": 75.1,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.434,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "bokorkencono",
   "nomor": 5,
   "file": "bokor_kencono 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.475,
   "glcm_entropy": 8.736,
   "fractal_dimension": 1.885,
@@ -386,13 +437,15 @@
   "lbp_entropy": 0.8476,
   "skor": 71.7,
   "kelas": "rumit",
+  "confidence_motif": 0.353,
   "warna_tebak": 5,
-  "warna_tanpa_dasar": 4
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "bokorkencono",
   "nomor": 6,
   "file": "bokor_kencono 6 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5333,
   "glcm_entropy": 7.928,
   "fractal_dimension": 1.884,
@@ -401,13 +454,15 @@
   "lbp_entropy": 0.7965,
   "skor": 65.8,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "bokorkencono",
   "nomor": 7,
   "file": "bokor_kencono 7 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3812,
   "glcm_entropy": 7.609,
   "fractal_dimension": 1.82,
@@ -416,13 +471,15 @@
   "lbp_entropy": 0.8082,
   "skor": 64.4,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "bokorkencono",
   "nomor": 8,
   "file": "bokor_kencono 8 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4792,
   "glcm_entropy": 8.039,
   "fractal_dimension": 1.87,
@@ -431,13 +488,15 @@
   "lbp_entropy": 0.8306,
   "skor": 69.4,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "bokorkencono",
   "nomor": 9,
   "file": "bokor_kencono 9 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4419,
   "glcm_entropy": 7.646,
   "fractal_dimension": 1.839,
@@ -446,13 +505,15 @@
   "lbp_entropy": 0.829,
   "skor": 71.8,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "buketan",
   "nomor": 1,
   "file": "buketan 1 sedang.png",
+  "kategori": "foto",
   "edge_density": 0.2104,
   "glcm_entropy": 4.986,
   "fractal_dimension": 1.634,
@@ -461,6 +522,7 @@
   "lbp_entropy": 0.8003,
   "skor": 41.5,
   "kelas": "sedang",
+  "confidence_motif": 0.581,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -468,6 +530,7 @@
   "motif": "buketan",
   "nomor": 10,
   "file": "buketan 10 sedang.jpg",
+  "kategori": "digital",
   "edge_density": 0.3498,
   "glcm_entropy": 5.972,
   "fractal_dimension": 1.775,
@@ -476,6 +539,7 @@
   "lbp_entropy": 0.7421,
   "skor": 51.5,
   "kelas": "sedang",
+  "confidence_motif": 0.466,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -483,29 +547,33 @@
   "motif": "buketan",
   "nomor": 11,
   "file": "buketan 11 sedang.jpg",
-  "edge_density": 0.3528,
-  "glcm_entropy": 6.92,
+  "kategori": "foto",
+  "edge_density": 0.3529,
+  "glcm_entropy": 6.908,
   "fractal_dimension": 1.796,
-  "component_density": 47.53,
-  "fft_high_ratio": 0.0674,
-  "lbp_entropy": 0.783,
-  "skor": 55.0,
+  "component_density": 47.85,
+  "fft_high_ratio": 0.0669,
+  "lbp_entropy": 0.7779,
+  "skor": 54.9,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.366,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "buketan",
   "nomor": 12,
   "file": "buketan 12 sedang.jpg",
-  "edge_density": 0.2889,
-  "glcm_entropy": 7.473,
+  "kategori": "foto",
+  "edge_density": 0.2888,
+  "glcm_entropy": 7.459,
   "fractal_dimension": 1.787,
-  "component_density": 23.94,
-  "fft_high_ratio": 0.2227,
-  "lbp_entropy": 0.8583,
-  "skor": 52.5,
+  "component_density": 24.93,
+  "fft_high_ratio": 0.2206,
+  "lbp_entropy": 0.8571,
+  "skor": 52.4,
   "kelas": "sedang",
+  "confidence_motif": 0.512,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -513,6 +581,7 @@
   "motif": "buketan",
   "nomor": 13,
   "file": "buketan 13 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3457,
   "glcm_entropy": 7.943,
   "fractal_dimension": 1.792,
@@ -521,13 +590,15 @@
   "lbp_entropy": 0.8318,
   "skor": 60.2,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.5,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "buketan",
   "nomor": 14,
   "file": "buketan 14 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3238,
   "glcm_entropy": 6.863,
   "fractal_dimension": 1.787,
@@ -536,6 +607,7 @@
   "lbp_entropy": 0.7817,
   "skor": 51.8,
   "kelas": "sedang",
+  "confidence_motif": 0.396,
   "warna_tebak": 5,
   "warna_tanpa_dasar": 5
  },
@@ -543,36 +615,41 @@
   "motif": "buketan",
   "nomor": 15,
   "file": "buketan 15 sedang.jpg",
-  "edge_density": 0.3463,
-  "glcm_entropy": 6.384,
+  "kategori": "foto",
+  "edge_density": 0.3464,
+  "glcm_entropy": 6.366,
   "fractal_dimension": 1.79,
-  "component_density": 41.99,
-  "fft_high_ratio": 0.1578,
-  "lbp_entropy": 0.8095,
-  "skor": 54.0,
+  "component_density": 41.34,
+  "fft_high_ratio": 0.1562,
+  "lbp_entropy": 0.8038,
+  "skor": 53.8,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.42,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "buketan",
   "nomor": 2,
   "file": "buketan 2 sederhana.jpg",
-  "edge_density": 0.2238,
-  "glcm_entropy": 5.842,
+  "kategori": "foto",
+  "edge_density": 0.224,
+  "glcm_entropy": 5.819,
   "fractal_dimension": 1.653,
-  "component_density": 41.99,
-  "fft_high_ratio": 0.2893,
-  "lbp_entropy": 0.8531,
+  "component_density": 43.95,
+  "fft_high_ratio": 0.2865,
+  "lbp_entropy": 0.851,
   "skor": 45.2,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.671,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "buketan",
   "nomor": 3,
   "file": "buketan 3 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3483,
   "glcm_entropy": 8.434,
   "fractal_dimension": 1.751,
@@ -581,13 +658,15 @@
   "lbp_entropy": 0.8369,
   "skor": 61.9,
   "kelas": "sedang",
-  "warna_tebak": 5,
+  "confidence_motif": 0.375,
+  "warna_tebak": 4,
   "warna_tanpa_dasar": 4
  },
  {
   "motif": "buketan",
   "nomor": 4,
   "file": "buketan 4 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3922,
   "glcm_entropy": 8.681,
   "fractal_dimension": 1.803,
@@ -596,6 +675,7 @@
   "lbp_entropy": 0.8413,
   "skor": 68.7,
   "kelas": "rumit",
+  "confidence_motif": 0.43,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -603,51 +683,58 @@
   "motif": "buketan",
   "nomor": 5,
   "file": "buketan 5 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.2467,
-  "glcm_entropy": 6.505,
+  "glcm_entropy": 6.496,
   "fractal_dimension": 1.67,
-  "component_density": 65.95,
-  "fft_high_ratio": 0.1357,
-  "lbp_entropy": 0.8242,
-  "skor": 46.5,
+  "component_density": 63.34,
+  "fft_high_ratio": 0.1348,
+  "lbp_entropy": 0.8226,
+  "skor": 46.2,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.469,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "buketan",
   "nomor": 6,
   "file": "buketan 6 rumit.jpg",
-  "edge_density": 0.2743,
-  "glcm_entropy": 7.308,
+  "kategori": "foto",
+  "edge_density": 0.2744,
+  "glcm_entropy": 7.291,
   "fractal_dimension": 1.732,
   "component_density": 85.45,
-  "fft_high_ratio": 0.1457,
-  "lbp_entropy": 0.8337,
-  "skor": 53.3,
+  "fft_high_ratio": 0.144,
+  "lbp_entropy": 0.833,
+  "skor": 53.2,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
- },
- {
-  "motif": "buketan",
-  "nomor": 7,
-  "file": "buketan 7 rumit.jpg",
-  "edge_density": 0.2335,
-  "glcm_entropy": 6.658,
-  "fractal_dimension": 1.661,
-  "component_density": 90.82,
-  "fft_high_ratio": 0.1537,
-  "lbp_entropy": 0.858,
-  "skor": 48.0,
-  "kelas": "sedang",
+  "confidence_motif": 0.411,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
  {
   "motif": "buketan",
+  "nomor": 7,
+  "file": "buketan 7 rumit.jpg",
+  "kategori": "foto",
+  "edge_density": 0.2337,
+  "glcm_entropy": 6.645,
+  "fractal_dimension": 1.661,
+  "component_density": 90.56,
+  "fft_high_ratio": 0.1521,
+  "lbp_entropy": 0.8572,
+  "skor": 47.9,
+  "kelas": "sedang",
+  "confidence_motif": 0.462,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
+ },
+ {
+  "motif": "buketan",
   "nomor": 8,
   "file": "buketan 8 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3756,
   "glcm_entropy": 8.525,
   "fractal_dimension": 1.787,
@@ -656,13 +743,15 @@
   "lbp_entropy": 0.8226,
   "skor": 65.6,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "buketan",
   "nomor": 9,
   "file": "buketan 9 sedang.png",
+  "kategori": "foto",
   "edge_density": 0.2871,
   "glcm_entropy": 7.197,
   "fractal_dimension": 1.704,
@@ -671,28 +760,32 @@
   "lbp_entropy": 0.8397,
   "skor": 50.6,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.412,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "dayak",
   "nomor": 1,
   "file": "dayak 1 sedang.jpg",
-  "edge_density": 0.4975,
+  "kategori": "foto",
+  "edge_density": 0.4973,
   "glcm_entropy": 7.396,
   "fractal_dimension": 1.861,
-  "component_density": 17.93,
-  "fft_high_ratio": 0.1718,
-  "lbp_entropy": 0.8393,
+  "component_density": 17.2,
+  "fft_high_ratio": 0.173,
+  "lbp_entropy": 0.8402,
   "skor": 64.3,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "dayak",
   "nomor": 10,
   "file": "dayak 10 sedang.jpg",
+  "kategori": "digital",
   "edge_density": 0.4715,
   "glcm_entropy": 6.272,
   "fractal_dimension": 1.807,
@@ -701,13 +794,15 @@
   "lbp_entropy": 0.8108,
   "skor": 60.3,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "dayak",
   "nomor": 11,
   "file": "dayak 11 rumit.jpeg",
+  "kategori": "foto",
   "edge_density": 0.4612,
   "glcm_entropy": 9.16,
   "fractal_dimension": 1.84,
@@ -716,13 +811,15 @@
   "lbp_entropy": 0.8679,
   "skor": 76.7,
   "kelas": "rumit",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.49,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "dayak",
   "nomor": 12,
   "file": "dayak 12 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.6888,
   "glcm_entropy": 8.947,
   "fractal_dimension": 1.9,
@@ -731,13 +828,15 @@
   "lbp_entropy": 0.846,
   "skor": 75.8,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.513,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "dayak",
   "nomor": 13,
   "file": "dayak 13 rumit.jpeg",
+  "kategori": "foto",
   "edge_density": 0.5427,
   "glcm_entropy": 9.166,
   "fractal_dimension": 1.87,
@@ -746,13 +845,15 @@
   "lbp_entropy": 0.8638,
   "skor": 72.2,
   "kelas": "rumit",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.377,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "dayak",
   "nomor": 14,
   "file": "dayak 14 sedang.png",
+  "kategori": "digital",
   "edge_density": 0.6806,
   "glcm_entropy": 5.988,
   "fractal_dimension": 1.875,
@@ -761,13 +862,15 @@
   "lbp_entropy": 0.6346,
   "skor": 65.1,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.461,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "dayak",
   "nomor": 15,
   "file": "dayak 15 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3674,
   "glcm_entropy": 7.797,
   "fractal_dimension": 1.834,
@@ -776,13 +879,15 @@
   "lbp_entropy": 0.8558,
   "skor": 69.7,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.455,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "dayak",
   "nomor": 2,
   "file": "dayak 2 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.6318,
   "glcm_entropy": 8.659,
   "fractal_dimension": 1.852,
@@ -791,28 +896,32 @@
   "lbp_entropy": 0.8052,
   "skor": 69.5,
   "kelas": "rumit",
-  "warna_tebak": 8,
-  "warna_tanpa_dasar": 8
+  "confidence_motif": 0.361,
+  "warna_tebak": 10,
+  "warna_tanpa_dasar": 10
  },
  {
   "motif": "dayak",
   "nomor": 3,
   "file": "dayak 3 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.6014,
-  "glcm_entropy": 8.946,
-  "fractal_dimension": 1.959,
+  "glcm_entropy": 8.947,
+  "fractal_dimension": 1.96,
   "component_density": 3.42,
-  "fft_high_ratio": 0.3067,
-  "lbp_entropy": 0.8109,
+  "fft_high_ratio": 0.3089,
+  "lbp_entropy": 0.8108,
   "skor": 70.5,
   "kelas": "rumit",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.382,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "dayak",
   "nomor": 4,
   "file": "dayak 4 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.413,
   "glcm_entropy": 8.75,
   "fractal_dimension": 1.842,
@@ -821,13 +930,15 @@
   "lbp_entropy": 0.8455,
   "skor": 71.9,
   "kelas": "rumit",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.418,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "dayak",
   "nomor": 5,
   "file": "dayak 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4523,
   "glcm_entropy": 6.937,
   "fractal_dimension": 1.837,
@@ -836,13 +947,15 @@
   "lbp_entropy": 0.835,
   "skor": 74.8,
   "kelas": "rumit",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.411,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "dayak",
   "nomor": 6,
   "file": "dayak 6 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.519,
   "glcm_entropy": 6.567,
   "fractal_dimension": 1.814,
@@ -851,13 +964,15 @@
   "lbp_entropy": 0.8349,
   "skor": 70.8,
   "kelas": "rumit",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.378,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "dayak",
   "nomor": 7,
   "file": "dayak 7 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.575,
   "glcm_entropy": 8.721,
   "fractal_dimension": 1.886,
@@ -866,6 +981,7 @@
   "lbp_entropy": 0.8626,
   "skor": 76.1,
   "kelas": "rumit",
+  "confidence_motif": 0.516,
   "warna_tebak": 4,
   "warna_tanpa_dasar": 4
  },
@@ -873,6 +989,7 @@
   "motif": "dayak",
   "nomor": 8,
   "file": "dayak 8 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4165,
   "glcm_entropy": 8.401,
   "fractal_dimension": 1.773,
@@ -881,13 +998,15 @@
   "lbp_entropy": 0.8646,
   "skor": 64.7,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.347,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "dayak",
   "nomor": 9,
   "file": "dayak 9 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5338,
   "glcm_entropy": 9.043,
   "fractal_dimension": 1.794,
@@ -896,6 +1015,7 @@
   "lbp_entropy": 0.869,
   "skor": 79.1,
   "kelas": "rumit",
+  "confidence_motif": 0.486,
   "warna_tebak": 5,
   "warna_tanpa_dasar": 5
  },
@@ -903,6 +1023,7 @@
   "motif": "jlamprang",
   "nomor": 1,
   "file": "jlamprang 1 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.6917,
   "glcm_entropy": 8.728,
   "fractal_dimension": 1.895,
@@ -911,13 +1032,15 @@
   "lbp_entropy": 0.8561,
   "skor": 79.5,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.579,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "jlamprang",
   "nomor": 10,
   "file": "jlamprang 10 sederhana.png",
+  "kategori": "digital",
   "edge_density": 0.2935,
   "glcm_entropy": 4.828,
   "fractal_dimension": 1.724,
@@ -926,13 +1049,15 @@
   "lbp_entropy": 0.6371,
   "skor": 43.3,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.494,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "jlamprang",
   "nomor": 11,
   "file": "jlamprang 11 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5678,
   "glcm_entropy": 6.706,
   "fractal_dimension": 1.922,
@@ -941,28 +1066,32 @@
   "lbp_entropy": 0.8062,
   "skor": 69.6,
   "kelas": "rumit",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.484,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "jlamprang",
   "nomor": 12,
   "file": "jlamprang 12 sederhana.jpg",
-  "edge_density": 0.4848,
-  "glcm_entropy": 7.513,
+  "kategori": "foto",
+  "edge_density": 0.4849,
+  "glcm_entropy": 7.499,
   "fractal_dimension": 1.88,
-  "component_density": 27.02,
-  "fft_high_ratio": 0.2678,
-  "lbp_entropy": 0.8605,
-  "skor": 67.8,
+  "component_density": 26.69,
+  "fft_high_ratio": 0.266,
+  "lbp_entropy": 0.8596,
+  "skor": 67.7,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.374,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "jlamprang",
   "nomor": 13,
   "file": "jlamprang 13 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5974,
   "glcm_entropy": 8.165,
   "fractal_dimension": 1.923,
@@ -971,6 +1100,7 @@
   "lbp_entropy": 0.847,
   "skor": 77.9,
   "kelas": "rumit",
+  "confidence_motif": 0.594,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -978,6 +1108,7 @@
   "motif": "jlamprang",
   "nomor": 14,
   "file": "jlamprang 14 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.3959,
   "glcm_entropy": 7.131,
   "fractal_dimension": 1.796,
@@ -986,13 +1117,15 @@
   "lbp_entropy": 0.8097,
   "skor": 60.7,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.387,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "jlamprang",
   "nomor": 15,
   "file": "jlamprang 15 sederhana.png",
+  "kategori": "foto",
   "edge_density": 0.4873,
   "glcm_entropy": 6.514,
   "fractal_dimension": 1.83,
@@ -1001,6 +1134,7 @@
   "lbp_entropy": 0.8043,
   "skor": 64.0,
   "kelas": "sedang",
+  "confidence_motif": 0.313,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -1008,6 +1142,7 @@
   "motif": "jlamprang",
   "nomor": 2,
   "file": "jlamprang 2 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4859,
   "glcm_entropy": 8.225,
   "fractal_dimension": 1.883,
@@ -1016,13 +1151,15 @@
   "lbp_entropy": 0.8451,
   "skor": 75.3,
   "kelas": "rumit",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.551,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "jlamprang",
   "nomor": 3,
   "file": "jlamprang 3 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5925,
   "glcm_entropy": 7.375,
   "fractal_dimension": 1.903,
@@ -1031,13 +1168,15 @@
   "lbp_entropy": 0.7907,
   "skor": 68.2,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.438,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "jlamprang",
   "nomor": 4,
   "file": "jlamprang 4 sederhana.png",
+  "kategori": "digital",
   "edge_density": 0.2805,
   "glcm_entropy": 4.693,
   "fractal_dimension": 1.703,
@@ -1046,13 +1185,15 @@
   "lbp_entropy": 0.6349,
   "skor": 41.3,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.494,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "jlamprang",
   "nomor": 5,
   "file": "jlamprang 5 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.457,
   "glcm_entropy": 8.051,
   "fractal_dimension": 1.859,
@@ -1061,13 +1202,15 @@
   "lbp_entropy": 0.8408,
   "skor": 71.6,
   "kelas": "rumit",
-  "warna_tebak": 7,
-  "warna_tanpa_dasar": 7
+  "confidence_motif": 0.471,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "jlamprang",
   "nomor": 6,
   "file": "jlamprang 6 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4752,
   "glcm_entropy": 8.179,
   "fractal_dimension": 1.875,
@@ -1076,6 +1219,7 @@
   "lbp_entropy": 0.8476,
   "skor": 73.9,
   "kelas": "rumit",
+  "confidence_motif": 0.517,
   "warna_tebak": 7,
   "warna_tanpa_dasar": 7
  },
@@ -1083,6 +1227,7 @@
   "motif": "jlamprang",
   "nomor": 7,
   "file": "jlamprang 7 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5002,
   "glcm_entropy": 8.535,
   "fractal_dimension": 1.896,
@@ -1091,13 +1236,15 @@
   "lbp_entropy": 0.8426,
   "skor": 68.9,
   "kelas": "rumit",
-  "warna_tebak": 7,
-  "warna_tanpa_dasar": 7
+  "confidence_motif": 0.315,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "jlamprang",
   "nomor": 8,
   "file": "jlamprang 8 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4313,
   "glcm_entropy": 7.644,
   "fractal_dimension": 1.823,
@@ -1106,13 +1253,15 @@
   "lbp_entropy": 0.7797,
   "skor": 61.7,
   "kelas": "sedang",
-  "warna_tebak": 7,
-  "warna_tanpa_dasar": 7
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "jlamprang",
   "nomor": 9,
   "file": "jlamprang 9 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4183,
   "glcm_entropy": 7.22,
   "fractal_dimension": 1.845,
@@ -1121,13 +1270,15 @@
   "lbp_entropy": 0.8152,
   "skor": 67.7,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.528,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "kawung",
   "nomor": 1,
   "file": "kawung 1 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5167,
   "glcm_entropy": 7.484,
   "fractal_dimension": 1.864,
@@ -1136,6 +1287,7 @@
   "lbp_entropy": 0.8058,
   "skor": 62.9,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -1143,6 +1295,7 @@
   "motif": "kawung",
   "nomor": 10,
   "file": "kawung 10 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4754,
   "glcm_entropy": 7.298,
   "fractal_dimension": 1.769,
@@ -1151,13 +1304,15 @@
   "lbp_entropy": 0.8437,
   "skor": 63.4,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "kawung",
   "nomor": 11,
   "file": "kawung 11 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5619,
   "glcm_entropy": 8.192,
   "fractal_dimension": 1.925,
@@ -1166,13 +1321,15 @@
   "lbp_entropy": 0.8401,
   "skor": 66.3,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "kawung",
   "nomor": 12,
   "file": "kawung 12 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.6542,
   "glcm_entropy": 9.014,
   "fractal_dimension": 1.906,
@@ -1181,13 +1338,15 @@
   "lbp_entropy": 0.8668,
   "skor": 72.6,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.41,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "kawung",
   "nomor": 13,
   "file": "kawung 13 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4942,
   "glcm_entropy": 6.615,
   "fractal_dimension": 1.816,
@@ -1196,13 +1355,15 @@
   "lbp_entropy": 0.8792,
   "skor": 71.1,
   "kelas": "rumit",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "kawung",
   "nomor": 14,
   "file": "kawung 14 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4606,
   "glcm_entropy": 8.565,
   "fractal_dimension": 1.788,
@@ -1211,13 +1372,15 @@
   "lbp_entropy": 0.8734,
   "skor": 74.3,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.379,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "kawung",
   "nomor": 15,
   "file": "kawung 15 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5661,
   "glcm_entropy": 7.543,
   "fractal_dimension": 1.89,
@@ -1226,13 +1389,15 @@
   "lbp_entropy": 0.7418,
   "skor": 62.3,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "kawung",
   "nomor": 2,
   "file": "kawung 2 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5295,
   "glcm_entropy": 7.678,
   "fractal_dimension": 1.895,
@@ -1241,13 +1406,15 @@
   "lbp_entropy": 0.7536,
   "skor": 65.7,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "kawung",
   "nomor": 3,
   "file": "kawung 3 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4961,
   "glcm_entropy": 7.606,
   "fractal_dimension": 1.843,
@@ -1256,13 +1423,15 @@
   "lbp_entropy": 0.7637,
   "skor": 61.6,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "kawung",
   "nomor": 4,
   "file": "kawung 4 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4121,
   "glcm_entropy": 7.316,
   "fractal_dimension": 1.775,
@@ -1271,13 +1440,15 @@
   "lbp_entropy": 0.8558,
   "skor": 68.6,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "kawung",
   "nomor": 5,
   "file": "kawung 5 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.6191,
   "glcm_entropy": 8.788,
   "fractal_dimension": 1.879,
@@ -1286,13 +1457,15 @@
   "lbp_entropy": 0.8514,
   "skor": 68.3,
   "kelas": "rumit",
-  "warna_tebak": 3,
+  "confidence_motif": 0.308,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "kawung",
   "nomor": 6,
   "file": "kawung 6 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.6585,
   "glcm_entropy": 7.619,
   "fractal_dimension": 1.783,
@@ -1301,13 +1474,15 @@
   "lbp_entropy": 0.8452,
   "skor": 64.1,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "kawung",
   "nomor": 7,
   "file": "kawung 7 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5766,
   "glcm_entropy": 7.074,
   "fractal_dimension": 1.862,
@@ -1316,13 +1491,15 @@
   "lbp_entropy": 0.8706,
   "skor": 65.2,
   "kelas": "sedang",
+  "confidence_motif": 0.348,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "kawung",
   "nomor": 8,
   "file": "kawung 8 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.7167,
   "glcm_entropy": 7.309,
   "fractal_dimension": 1.908,
@@ -1331,6 +1508,7 @@
   "lbp_entropy": 0.8655,
   "skor": 74.1,
   "kelas": "rumit",
+  "confidence_motif": 0.552,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -1338,6 +1516,7 @@
   "motif": "kawung",
   "nomor": 9,
   "file": "kawung 9 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.408,
   "glcm_entropy": 7.333,
   "fractal_dimension": 1.769,
@@ -1346,13 +1525,15 @@
   "lbp_entropy": 0.8578,
   "skor": 68.2,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "liong",
   "nomor": 1,
   "file": "liong 1 rumit.png",
+  "kategori": "foto",
   "edge_density": 0.3356,
   "glcm_entropy": 5.279,
   "fractal_dimension": 1.766,
@@ -1361,13 +1542,15 @@
   "lbp_entropy": 0.8222,
   "skor": 52.3,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.533,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "liong",
   "nomor": 10,
   "file": "liong 10 sedang.jpeg",
+  "kategori": "foto",
   "edge_density": 0.3503,
   "glcm_entropy": 7.736,
   "fractal_dimension": 1.75,
@@ -1376,13 +1559,15 @@
   "lbp_entropy": 0.8064,
   "skor": 56.9,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.465,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "liong",
   "nomor": 11,
   "file": "liong 11 sederhana.png",
+  "kategori": "foto",
   "edge_density": 0.3802,
   "glcm_entropy": 6.949,
   "fractal_dimension": 1.791,
@@ -1391,13 +1576,15 @@
   "lbp_entropy": 0.745,
   "skor": 55.3,
   "kelas": "sedang",
+  "confidence_motif": 0.339,
   "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "liong",
   "nomor": 12,
   "file": "liong 12 rumit.png",
+  "kategori": "foto",
   "edge_density": 0.4206,
   "glcm_entropy": 7.823,
   "fractal_dimension": 1.8,
@@ -1406,13 +1593,15 @@
   "lbp_entropy": 0.751,
   "skor": 63.7,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "liong",
   "nomor": 13,
   "file": "liong 13 rumit.png",
+  "kategori": "foto",
   "edge_density": 0.4013,
   "glcm_entropy": 7.596,
   "fractal_dimension": 1.781,
@@ -1421,13 +1610,15 @@
   "lbp_entropy": 0.6928,
   "skor": 60.5,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.301,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "liong",
   "nomor": 14,
   "file": "liong 14 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3606,
   "glcm_entropy": 6.741,
   "fractal_dimension": 1.782,
@@ -1436,13 +1627,15 @@
   "lbp_entropy": 0.7303,
   "skor": 55.3,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.372,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "liong",
   "nomor": 15,
   "file": "liong 15 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3579,
   "glcm_entropy": 6.29,
   "fractal_dimension": 1.806,
@@ -1451,6 +1644,7 @@
   "lbp_entropy": 0.7387,
   "skor": 56.6,
   "kelas": "sedang",
+  "confidence_motif": 0.565,
   "warna_tebak": 5,
   "warna_tanpa_dasar": 5
  },
@@ -1458,6 +1652,7 @@
   "motif": "liong",
   "nomor": 2,
   "file": "liong 2 sedang.jpeg",
+  "kategori": "foto",
   "edge_density": 0.3697,
   "glcm_entropy": 7.819,
   "fractal_dimension": 1.746,
@@ -1466,13 +1661,15 @@
   "lbp_entropy": 0.7744,
   "skor": 57.3,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.37,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "liong",
   "nomor": 3,
   "file": "liong 3 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3387,
   "glcm_entropy": 6.054,
   "fractal_dimension": 1.785,
@@ -1481,13 +1678,15 @@
   "lbp_entropy": 0.7284,
   "skor": 54.4,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.58,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "liong",
   "nomor": 4,
   "file": "liong 4 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4709,
   "glcm_entropy": 8.307,
   "fractal_dimension": 1.859,
@@ -1496,6 +1695,7 @@
   "lbp_entropy": 0.7643,
   "skor": 66.1,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 5,
   "warna_tanpa_dasar": 5
  },
@@ -1503,6 +1703,7 @@
   "motif": "liong",
   "nomor": 5,
   "file": "liong 5 rumit.png",
+  "kategori": "foto",
   "edge_density": 0.462,
   "glcm_entropy": 7.426,
   "fractal_dimension": 1.816,
@@ -1511,13 +1712,15 @@
   "lbp_entropy": 0.7392,
   "skor": 63.4,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "liong",
   "nomor": 6,
   "file": "liong 6 sedang.jpeg",
+  "kategori": "foto",
   "edge_density": 0.3675,
   "glcm_entropy": 7.716,
   "fractal_dimension": 1.768,
@@ -1526,6 +1729,7 @@
   "lbp_entropy": 0.7898,
   "skor": 59.5,
   "kelas": "sedang",
+  "confidence_motif": 0.485,
   "warna_tebak": 5,
   "warna_tanpa_dasar": 5
  },
@@ -1533,6 +1737,7 @@
   "motif": "liong",
   "nomor": 7,
   "file": "liong 7 rumit.png",
+  "kategori": "foto",
   "edge_density": 0.3997,
   "glcm_entropy": 6.952,
   "fractal_dimension": 1.808,
@@ -1541,13 +1746,15 @@
   "lbp_entropy": 0.8096,
   "skor": 61.2,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.35,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "liong",
   "nomor": 8,
   "file": "liong 8 sedang.jpeg",
+  "kategori": "foto",
   "edge_density": 0.3356,
   "glcm_entropy": 7.161,
   "fractal_dimension": 1.774,
@@ -1556,13 +1763,15 @@
   "lbp_entropy": 0.7469,
   "skor": 52.2,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.384,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "liong",
   "nomor": 9,
   "file": "liong 9 rumit.png",
+  "kategori": "foto",
   "edge_density": 0.447,
   "glcm_entropy": 7.609,
   "fractal_dimension": 1.812,
@@ -1571,28 +1780,32 @@
   "lbp_entropy": 0.7475,
   "skor": 64.3,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 4,
-  "warna_tanpa_dasar": 3
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "megamendung",
   "nomor": 1,
   "file": "megamendung 1 sedang.jpg",
-  "edge_density": 0.3571,
-  "glcm_entropy": 6.858,
-  "fractal_dimension": 1.766,
+  "kategori": "foto",
+  "edge_density": 0.3564,
+  "glcm_entropy": 6.848,
+  "fractal_dimension": 1.765,
   "component_density": 4.88,
-  "fft_high_ratio": 0.2631,
-  "lbp_entropy": 0.8448,
+  "fft_high_ratio": 0.2661,
+  "lbp_entropy": 0.8447,
   "skor": 55.9,
   "kelas": "sedang",
-  "warna_tebak": 8,
-  "warna_tanpa_dasar": 7
+  "confidence_motif": 0.495,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "megamendung",
   "nomor": 10,
   "file": "megamendung 10 sederhana.jpeg",
+  "kategori": "digital",
   "edge_density": 0.1685,
   "glcm_entropy": 3.02,
   "fractal_dimension": 1.549,
@@ -1601,28 +1814,32 @@
   "lbp_entropy": 0.5518,
   "skor": 25.4,
   "kelas": "sederhana",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.656,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "megamendung",
   "nomor": 11,
   "file": "megamendung 11 sederhana.jpg",
-  "edge_density": 0.2409,
-  "glcm_entropy": 4.389,
+  "kategori": "digital",
+  "edge_density": 0.2412,
+  "glcm_entropy": 4.367,
   "fractal_dimension": 1.669,
   "component_density": 15.0,
-  "fft_high_ratio": 0.089,
-  "lbp_entropy": 0.6593,
+  "fft_high_ratio": 0.0892,
+  "lbp_entropy": 0.6494,
   "skor": 36.4,
   "kelas": "sedang",
-  "warna_tebak": 4,
+  "confidence_motif": 0.548,
+  "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
  {
   "motif": "megamendung",
   "nomor": 12,
   "file": "megamendung 12 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.1584,
   "glcm_entropy": 5.512,
   "fractal_dimension": 1.496,
@@ -1631,13 +1848,15 @@
   "lbp_entropy": 0.835,
   "skor": 30.8,
   "kelas": "sederhana",
+  "confidence_motif": 0.54,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "megamendung",
   "nomor": 13,
   "file": "megamendung 13 sederhana.jpg",
+  "kategori": "digital",
   "edge_density": 0.1063,
   "glcm_entropy": 4.746,
   "fractal_dimension": 1.459,
@@ -1646,73 +1865,83 @@
   "lbp_entropy": 0.5893,
   "skor": 23.3,
   "kelas": "sederhana",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.623,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "megamendung",
   "nomor": 14,
   "file": "megamendung 14 sedang.png",
-  "edge_density": 0.3453,
-  "glcm_entropy": 5.804,
+  "kategori": "digital",
+  "edge_density": 0.345,
+  "glcm_entropy": 5.775,
   "fractal_dimension": 1.777,
   "component_density": 6.35,
-  "fft_high_ratio": 0.0963,
-  "lbp_entropy": 0.7248,
-  "skor": 48.8,
+  "fft_high_ratio": 0.0965,
+  "lbp_entropy": 0.7076,
+  "skor": 48.7,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.401,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "megamendung",
   "nomor": 15,
   "file": "megamendung 15 sederhana.jpg",
-  "edge_density": 0.2403,
-  "glcm_entropy": 6.356,
+  "kategori": "foto",
+  "edge_density": 0.2404,
+  "glcm_entropy": 6.343,
   "fractal_dimension": 1.627,
-  "component_density": 8.46,
-  "fft_high_ratio": 0.1108,
-  "lbp_entropy": 0.8493,
-  "skor": 40.6,
+  "component_density": 8.14,
+  "fft_high_ratio": 0.1101,
+  "lbp_entropy": 0.8484,
+  "skor": 40.5,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.481,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "megamendung",
   "nomor": 2,
   "file": "megamendung 2 sedang.jpg",
-  "edge_density": 0.2583,
-  "glcm_entropy": 5.29,
+  "kategori": "digital",
+  "edge_density": 0.2585,
+  "glcm_entropy": 5.253,
   "fractal_dimension": 1.682,
   "component_density": 8.46,
-  "fft_high_ratio": 0.059,
-  "lbp_entropy": 0.73,
-  "skor": 40.2,
+  "fft_high_ratio": 0.0583,
+  "lbp_entropy": 0.7234,
+  "skor": 40.1,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.505,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "megamendung",
   "nomor": 3,
   "file": "megamendung 3 sedang.jpg",
-  "edge_density": 0.2928,
-  "glcm_entropy": 6.527,
+  "kategori": "foto",
+  "edge_density": 0.2927,
+  "glcm_entropy": 6.494,
   "fractal_dimension": 1.716,
-  "component_density": 15.38,
-  "fft_high_ratio": 0.115,
-  "lbp_entropy": 0.8473,
-  "skor": 46.8,
+  "component_density": 13.67,
+  "fft_high_ratio": 0.1153,
+  "lbp_entropy": 0.8474,
+  "skor": 46.6,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.435,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "megamendung",
   "nomor": 4,
   "file": "megamendung 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.1992,
   "glcm_entropy": 7.231,
   "fractal_dimension": 1.589,
@@ -1721,13 +1950,15 @@
   "lbp_entropy": 0.8445,
   "skor": 41.1,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.462,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "megamendung",
   "nomor": 5,
   "file": "megamendung 5 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.2517,
   "glcm_entropy": 6.609,
   "fractal_dimension": 1.706,
@@ -1736,6 +1967,7 @@
   "lbp_entropy": 0.7945,
   "skor": 44.5,
   "kelas": "sedang",
+  "confidence_motif": 0.466,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -1743,66 +1975,75 @@
   "motif": "megamendung",
   "nomor": 6,
   "file": "megamendung 6 sedang.jpg",
-  "edge_density": 0.1715,
-  "glcm_entropy": 7.424,
-  "fractal_dimension": 1.554,
-  "component_density": 115.55,
-  "fft_high_ratio": 0.0514,
-  "lbp_entropy": 0.791,
-  "skor": 43.9,
+  "kategori": "foto",
+  "edge_density": 0.1717,
+  "glcm_entropy": 7.416,
+  "fractal_dimension": 1.555,
+  "component_density": 116.44,
+  "fft_high_ratio": 0.0511,
+  "lbp_entropy": 0.7882,
+  "skor": 44.0,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.402,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "megamendung",
   "nomor": 7,
   "file": "megamendung 7 sedang.jpg",
-  "edge_density": 0.3142,
-  "glcm_entropy": 6.145,
+  "kategori": "foto",
+  "edge_density": 0.3138,
+  "glcm_entropy": 6.14,
   "fractal_dimension": 1.724,
   "component_density": 6.18,
-  "fft_high_ratio": 0.177,
-  "lbp_entropy": 0.8562,
+  "fft_high_ratio": 0.1792,
+  "lbp_entropy": 0.8545,
   "skor": 48.7,
   "kelas": "sedang",
-  "warna_tebak": 7,
-  "warna_tanpa_dasar": 7
+  "confidence_motif": 0.478,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "megamendung",
   "nomor": 8,
   "file": "megamendung 8 sedang.png",
-  "edge_density": 0.3157,
-  "glcm_entropy": 5.457,
+  "kategori": "digital",
+  "edge_density": 0.3155,
+  "glcm_entropy": 5.418,
   "fractal_dimension": 1.748,
   "component_density": 3.42,
-  "fft_high_ratio": 0.064,
-  "lbp_entropy": 0.6752,
-  "skor": 45.1,
+  "fft_high_ratio": 0.0639,
+  "lbp_entropy": 0.6606,
+  "skor": 44.9,
   "kelas": "sedang",
+  "confidence_motif": 0.444,
   "warna_tebak": 5,
-  "warna_tanpa_dasar": 4
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "megamendung",
   "nomor": 9,
   "file": "megamendung 9 sederhana.jpg",
-  "edge_density": 0.1776,
-  "glcm_entropy": 6.301,
+  "kategori": "foto",
+  "edge_density": 0.1777,
+  "glcm_entropy": 6.291,
   "fractal_dimension": 1.561,
-  "component_density": 48.54,
-  "fft_high_ratio": 0.0186,
-  "lbp_entropy": 0.8051,
-  "skor": 37.2,
+  "component_density": 49.68,
+  "fft_high_ratio": 0.0184,
+  "lbp_entropy": 0.8013,
+  "skor": 37.3,
   "kelas": "sedang",
-  "warna_tebak": 7,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.507,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "parang",
   "nomor": 1,
   "file": "parang 1 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4441,
   "glcm_entropy": 7.772,
   "fractal_dimension": 1.801,
@@ -1811,13 +2052,15 @@
   "lbp_entropy": 0.8383,
   "skor": 68.9,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "parang",
   "nomor": 10,
   "file": "parang 10 sederhana.jpg",
+  "kategori": "digital",
   "edge_density": 0.5169,
   "glcm_entropy": 3.929,
   "fractal_dimension": 1.828,
@@ -1826,13 +2069,15 @@
   "lbp_entropy": 0.3696,
   "skor": 56.0,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.336,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "parang",
   "nomor": 11,
   "file": "parang 11 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5814,
   "glcm_entropy": 8.444,
   "fractal_dimension": 1.884,
@@ -1841,13 +2086,15 @@
   "lbp_entropy": 0.8373,
   "skor": 69.4,
   "kelas": "rumit",
-  "warna_tebak": 3,
+  "confidence_motif": 0.37,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "parang",
   "nomor": 12,
   "file": "parang 12 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.3768,
   "glcm_entropy": 6.92,
   "fractal_dimension": 1.758,
@@ -1856,13 +2103,15 @@
   "lbp_entropy": 0.7853,
   "skor": 55.6,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.34,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "parang",
   "nomor": 13,
   "file": "parang 13 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3658,
   "glcm_entropy": 7.407,
   "fractal_dimension": 1.752,
@@ -1871,13 +2120,15 @@
   "lbp_entropy": 0.7843,
   "skor": 54.5,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.341,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "parang",
   "nomor": 14,
   "file": "parang 14 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.2722,
   "glcm_entropy": 5.831,
   "fractal_dimension": 1.632,
@@ -1886,13 +2137,15 @@
   "lbp_entropy": 0.7837,
   "skor": 42.0,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.475,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "parang",
   "nomor": 15,
   "file": "parang 15 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3289,
   "glcm_entropy": 6.482,
   "fractal_dimension": 1.725,
@@ -1901,13 +2154,15 @@
   "lbp_entropy": 0.7769,
   "skor": 54.4,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.378,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "parang",
   "nomor": 2,
   "file": "parang 2 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.486,
   "glcm_entropy": 8.973,
   "fractal_dimension": 1.769,
@@ -1916,13 +2171,15 @@
   "lbp_entropy": 0.8515,
   "skor": 74.4,
   "kelas": "rumit",
+  "confidence_motif": 0.366,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "parang",
   "nomor": 3,
   "file": "parang 3 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.2852,
   "glcm_entropy": 7.674,
   "fractal_dimension": 1.617,
@@ -1931,13 +2188,15 @@
   "lbp_entropy": 0.8258,
   "skor": 60.4,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.41,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "parang",
   "nomor": 4,
   "file": "parang 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4623,
   "glcm_entropy": 7.875,
   "fractal_dimension": 1.834,
@@ -1946,13 +2205,15 @@
   "lbp_entropy": 0.831,
   "skor": 65.6,
   "kelas": "sedang",
-  "warna_tebak": 3,
+  "confidence_motif": 0.313,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "parang",
   "nomor": 5,
   "file": "parang 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.541,
   "glcm_entropy": 8.928,
   "fractal_dimension": 1.865,
@@ -1961,13 +2222,15 @@
   "lbp_entropy": 0.8171,
   "skor": 73.3,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.417,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "parang",
   "nomor": 6,
   "file": "parang 6 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4739,
   "glcm_entropy": 7.798,
   "fractal_dimension": 1.827,
@@ -1976,13 +2239,15 @@
   "lbp_entropy": 0.8422,
   "skor": 64.4,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "parang",
   "nomor": 7,
   "file": "parang 7 sedang.jpg",
+  "kategori": "digital",
   "edge_density": 0.5282,
   "glcm_entropy": 8.735,
   "fractal_dimension": 1.876,
@@ -1991,13 +2256,15 @@
   "lbp_entropy": 0.828,
   "skor": 78.2,
   "kelas": "rumit",
-  "warna_tebak": 5,
+  "confidence_motif": 0.579,
+  "warna_tebak": 4,
   "warna_tanpa_dasar": 4
  },
  {
   "motif": "parang",
   "nomor": 8,
   "file": "parang 8 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5564,
   "glcm_entropy": 7.586,
   "fractal_dimension": 1.847,
@@ -2006,13 +2273,15 @@
   "lbp_entropy": 0.8013,
   "skor": 65.1,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "parang",
   "nomor": 9,
   "file": "parang 9 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4213,
   "glcm_entropy": 7.145,
   "fractal_dimension": 1.757,
@@ -2021,13 +2290,15 @@
   "lbp_entropy": 0.8246,
   "skor": 63.4,
   "kelas": "sedang",
-  "warna_tebak": 3,
+  "confidence_motif": 0.335,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "sekarjagad",
   "nomor": 1,
   "file": "sekarjagad 1 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3864,
   "glcm_entropy": 8.342,
   "fractal_dimension": 1.823,
@@ -2036,13 +2307,15 @@
   "lbp_entropy": 0.8441,
   "skor": 72.7,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.333,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sekarjagad",
   "nomor": 10,
   "file": "sekarjagad 10 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.454,
   "glcm_entropy": 7.885,
   "fractal_dimension": 1.81,
@@ -2051,13 +2324,15 @@
   "lbp_entropy": 0.8713,
   "skor": 74.1,
   "kelas": "rumit",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.425,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "sekarjagad",
   "nomor": 11,
   "file": "sekarjagad 11 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4626,
   "glcm_entropy": 8.673,
   "fractal_dimension": 1.859,
@@ -2066,13 +2341,15 @@
   "lbp_entropy": 0.8111,
   "skor": 75.7,
   "kelas": "rumit",
-  "warna_tebak": 7,
-  "warna_tanpa_dasar": 7
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "sekarjagad",
   "nomor": 12,
   "file": "sekarjagad 12 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.541,
   "glcm_entropy": 8.366,
   "fractal_dimension": 1.908,
@@ -2081,13 +2358,15 @@
   "lbp_entropy": 0.8449,
   "skor": 70.9,
   "kelas": "rumit",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.419,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "sekarjagad",
   "nomor": 13,
   "file": "sekarjagad 13 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4026,
   "glcm_entropy": 7.048,
   "fractal_dimension": 1.841,
@@ -2096,6 +2375,7 @@
   "lbp_entropy": 0.8805,
   "skor": 69.0,
   "kelas": "rumit",
+  "confidence_motif": 0.34,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2103,6 +2383,7 @@
   "motif": "sekarjagad",
   "nomor": 14,
   "file": "sekarjagad 14 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5315,
   "glcm_entropy": 7.382,
   "fractal_dimension": 1.848,
@@ -2111,6 +2392,7 @@
   "lbp_entropy": 0.8768,
   "skor": 73.1,
   "kelas": "rumit",
+  "confidence_motif": 0.524,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2118,6 +2400,7 @@
   "motif": "sekarjagad",
   "nomor": 15,
   "file": "sekarjagad 15 rumit.jpg",
+  "kategori": "digital",
   "edge_density": 0.5397,
   "glcm_entropy": 8.53,
   "fractal_dimension": 1.865,
@@ -2126,13 +2409,15 @@
   "lbp_entropy": 0.8404,
   "skor": 76.5,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.549,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sekarjagad",
   "nomor": 2,
   "file": "sekarjagad 2 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5321,
   "glcm_entropy": 7.719,
   "fractal_dimension": 1.846,
@@ -2141,13 +2426,15 @@
   "lbp_entropy": 0.8089,
   "skor": 64.4,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "sekarjagad",
   "nomor": 3,
   "file": "sekarjagad 3 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.516,
   "glcm_entropy": 8.505,
   "fractal_dimension": 1.87,
@@ -2156,13 +2443,15 @@
   "lbp_entropy": 0.8467,
   "skor": 78.9,
   "kelas": "rumit",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.593,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sekarjagad",
   "nomor": 4,
   "file": "sekarjagad 4 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5345,
   "glcm_entropy": 7.817,
   "fractal_dimension": 1.903,
@@ -2171,13 +2460,15 @@
   "lbp_entropy": 0.8127,
   "skor": 67.1,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sekarjagad",
   "nomor": 5,
   "file": "sekarjagad 5 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4035,
   "glcm_entropy": 7.691,
   "fractal_dimension": 1.788,
@@ -2186,6 +2477,7 @@
   "lbp_entropy": 0.8242,
   "skor": 72.1,
   "kelas": "rumit",
+  "confidence_motif": 0.461,
   "warna_tebak": 6,
   "warna_tanpa_dasar": 6
  },
@@ -2193,6 +2485,7 @@
   "motif": "sekarjagad",
   "nomor": 6,
   "file": "sekarjagad 6 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4658,
   "glcm_entropy": 7.063,
   "fractal_dimension": 1.836,
@@ -2201,13 +2494,15 @@
   "lbp_entropy": 0.7909,
   "skor": 67.1,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "sekarjagad",
   "nomor": 7,
   "file": "sekarjagad 7 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5698,
   "glcm_entropy": 7.711,
   "fractal_dimension": 1.927,
@@ -2216,6 +2511,7 @@
   "lbp_entropy": 0.8021,
   "skor": 65.4,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -2223,6 +2519,7 @@
   "motif": "sekarjagad",
   "nomor": 8,
   "file": "sekarjagad 8 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5404,
   "glcm_entropy": 8.059,
   "fractal_dimension": 1.914,
@@ -2231,13 +2528,15 @@
   "lbp_entropy": 0.824,
   "skor": 67.5,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sekarjagad",
   "nomor": 9,
   "file": "sekarjagad 9 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5468,
   "glcm_entropy": 9.029,
   "fractal_dimension": 1.853,
@@ -2246,13 +2545,15 @@
   "lbp_entropy": 0.8606,
   "skor": 77.2,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.518,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 1,
   "file": "sidoluhur 1 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5112,
   "glcm_entropy": 8.058,
   "fractal_dimension": 1.881,
@@ -2261,13 +2562,15 @@
   "lbp_entropy": 0.7988,
   "skor": 65.2,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 10,
   "file": "sidoluhur 10 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5708,
   "glcm_entropy": 7.351,
   "fractal_dimension": 1.906,
@@ -2276,6 +2579,7 @@
   "lbp_entropy": 0.7532,
   "skor": 62.8,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -2283,6 +2587,7 @@
   "motif": "sidoluhur",
   "nomor": 11,
   "file": "sidoluhur 11 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5577,
   "glcm_entropy": 6.941,
   "fractal_dimension": 1.892,
@@ -2291,13 +2596,15 @@
   "lbp_entropy": 0.7798,
   "skor": 61.9,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 12,
   "file": "sidoluhur 12 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5986,
   "glcm_entropy": 6.568,
   "fractal_dimension": 1.938,
@@ -2306,13 +2613,15 @@
   "lbp_entropy": 0.7748,
   "skor": 61.6,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 13,
   "file": "sidoluhur 13 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5813,
   "glcm_entropy": 7.061,
   "fractal_dimension": 1.927,
@@ -2321,13 +2630,15 @@
   "lbp_entropy": 0.8229,
   "skor": 63.6,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 14,
   "file": "sidoluhur 14 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5941,
   "glcm_entropy": 7.582,
   "fractal_dimension": 1.932,
@@ -2336,13 +2647,15 @@
   "lbp_entropy": 0.8626,
   "skor": 69.4,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.429,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 15,
   "file": "sidoluhur 15 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5058,
   "glcm_entropy": 6.665,
   "fractal_dimension": 1.86,
@@ -2351,13 +2664,15 @@
   "lbp_entropy": 0.775,
   "skor": 61.1,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 2,
   "file": "sidoluhur 2 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5197,
   "glcm_entropy": 8.028,
   "fractal_dimension": 1.889,
@@ -2366,13 +2681,15 @@
   "lbp_entropy": 0.8146,
   "skor": 66.2,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 3,
   "file": "sidoluhur 3 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.2451,
   "glcm_entropy": 6.066,
   "fractal_dimension": 1.734,
@@ -2381,13 +2698,15 @@
   "lbp_entropy": 0.8236,
   "skor": 59.4,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.535,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "sidoluhur",
   "nomor": 4,
   "file": "sidoluhur 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4808,
   "glcm_entropy": 8.13,
   "fractal_dimension": 1.885,
@@ -2396,13 +2715,15 @@
   "lbp_entropy": 0.8464,
   "skor": 69.8,
   "kelas": "rumit",
+  "confidence_motif": 0.409,
   "warna_tebak": 4,
-  "warna_tanpa_dasar": 3
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "sidoluhur",
   "nomor": 5,
   "file": "sidoluhur 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.6788,
   "glcm_entropy": 8.66,
   "fractal_dimension": 1.952,
@@ -2411,13 +2732,15 @@
   "lbp_entropy": 0.861,
   "skor": 72.0,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.419,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidoluhur",
   "nomor": 6,
   "file": "sidoluhur 6 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5168,
   "glcm_entropy": 6.585,
   "fractal_dimension": 1.846,
@@ -2426,6 +2749,7 @@
   "lbp_entropy": 0.7678,
   "skor": 60.3,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 5,
   "warna_tanpa_dasar": 5
  },
@@ -2433,6 +2757,7 @@
   "motif": "sidoluhur",
   "nomor": 7,
   "file": "sidoluhur 7 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4173,
   "glcm_entropy": 7.708,
   "fractal_dimension": 1.825,
@@ -2441,6 +2766,7 @@
   "lbp_entropy": 0.8117,
   "skor": 65.9,
   "kelas": "sedang",
+  "confidence_motif": 0.316,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -2448,6 +2774,7 @@
   "motif": "sidoluhur",
   "nomor": 8,
   "file": "sidoluhur 8 sedang.png",
+  "kategori": "foto",
   "edge_density": 0.5325,
   "glcm_entropy": 7.582,
   "fractal_dimension": 1.899,
@@ -2456,6 +2783,7 @@
   "lbp_entropy": 0.7289,
   "skor": 68.9,
   "kelas": "rumit",
+  "confidence_motif": 0.302,
   "warna_tebak": 1,
   "warna_tanpa_dasar": 1
  },
@@ -2463,6 +2791,7 @@
   "motif": "sidoluhur",
   "nomor": 9,
   "file": "sidoluhur 9 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4625,
   "glcm_entropy": 5.751,
   "fractal_dimension": 1.833,
@@ -2471,13 +2800,15 @@
   "lbp_entropy": 0.7657,
   "skor": 59.1,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomukti",
   "nomor": 1,
   "file": "sidomukti 1 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.5472,
   "glcm_entropy": 9.031,
   "fractal_dimension": 1.911,
@@ -2486,13 +2817,15 @@
   "lbp_entropy": 0.8678,
   "skor": 76.3,
   "kelas": "rumit",
+  "confidence_motif": 0.498,
   "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "sidomukti",
   "nomor": 10,
   "file": "sidomukti 10 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5504,
   "glcm_entropy": 7.684,
   "fractal_dimension": 1.886,
@@ -2501,13 +2834,15 @@
   "lbp_entropy": 0.777,
   "skor": 66.3,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "sidomukti",
   "nomor": 11,
   "file": "sidomukti 11 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5919,
   "glcm_entropy": 7.944,
   "fractal_dimension": 1.937,
@@ -2516,13 +2851,15 @@
   "lbp_entropy": 0.7551,
   "skor": 66.7,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomukti",
   "nomor": 12,
   "file": "sidomukti 12 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.6026,
   "glcm_entropy": 7.055,
   "fractal_dimension": 1.933,
@@ -2531,13 +2868,15 @@
   "lbp_entropy": 0.8034,
   "skor": 68.4,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.414,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "sidomukti",
   "nomor": 13,
   "file": "sidomukti 13 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4936,
   "glcm_entropy": 8.026,
   "fractal_dimension": 1.922,
@@ -2546,6 +2885,7 @@
   "lbp_entropy": 0.8274,
   "skor": 74.1,
   "kelas": "rumit",
+  "confidence_motif": 0.492,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2553,6 +2893,7 @@
   "motif": "sidomukti",
   "nomor": 14,
   "file": "sidomukti 14 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4714,
   "glcm_entropy": 6.768,
   "fractal_dimension": 1.856,
@@ -2561,13 +2902,15 @@
   "lbp_entropy": 0.8236,
   "skor": 76.8,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.546,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "sidomukti",
   "nomor": 15,
   "file": "sidomukti 15 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.6363,
   "glcm_entropy": 7.745,
   "fractal_dimension": 1.932,
@@ -2576,6 +2919,7 @@
   "lbp_entropy": 0.8414,
   "skor": 71.6,
   "kelas": "rumit",
+  "confidence_motif": 0.475,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2583,6 +2927,7 @@
   "motif": "sidomukti",
   "nomor": 2,
   "file": "sidomukti 2 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.4823,
   "glcm_entropy": 7.039,
   "fractal_dimension": 1.847,
@@ -2591,13 +2936,15 @@
   "lbp_entropy": 0.7574,
   "skor": 66.0,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "sidomukti",
   "nomor": 3,
   "file": "sidomukti 3 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.3157,
   "glcm_entropy": 6.902,
   "fractal_dimension": 1.784,
@@ -2606,13 +2953,15 @@
   "lbp_entropy": 0.813,
   "skor": 62.6,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.333,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "sidomukti",
   "nomor": 4,
   "file": "sidomukti 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.7128,
   "glcm_entropy": 7.729,
   "fractal_dimension": 1.96,
@@ -2621,6 +2970,7 @@
   "lbp_entropy": 0.7889,
   "skor": 71.9,
   "kelas": "rumit",
+  "confidence_motif": 0.491,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2628,6 +2978,7 @@
   "motif": "sidomukti",
   "nomor": 5,
   "file": "sidomukti 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5202,
   "glcm_entropy": 8.275,
   "fractal_dimension": 1.921,
@@ -2636,6 +2987,7 @@
   "lbp_entropy": 0.8336,
   "skor": 77.9,
   "kelas": "rumit",
+  "confidence_motif": 0.587,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2643,6 +2995,7 @@
   "motif": "sidomukti",
   "nomor": 6,
   "file": "sidomukti 6 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5415,
   "glcm_entropy": 8.165,
   "fractal_dimension": 1.937,
@@ -2651,13 +3004,15 @@
   "lbp_entropy": 0.8405,
   "skor": 76.1,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.553,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "sidomukti",
   "nomor": 7,
   "file": "sidomukti 7 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.6034,
   "glcm_entropy": 7.345,
   "fractal_dimension": 1.91,
@@ -2666,13 +3021,15 @@
   "lbp_entropy": 0.7983,
   "skor": 72.9,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.511,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "sidomukti",
   "nomor": 8,
   "file": "sidomukti 8 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.481,
   "glcm_entropy": 6.647,
   "fractal_dimension": 1.892,
@@ -2681,6 +3038,7 @@
   "lbp_entropy": 0.8122,
   "skor": 80.7,
   "kelas": "rumit",
+  "confidence_motif": 0.674,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2688,6 +3046,7 @@
   "motif": "sidomukti",
   "nomor": 9,
   "file": "sidomukti 9 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4725,
   "glcm_entropy": 8.616,
   "fractal_dimension": 1.915,
@@ -2696,6 +3055,7 @@
   "lbp_entropy": 0.8577,
   "skor": 78.6,
   "kelas": "rumit",
+  "confidence_motif": 0.573,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2703,6 +3063,7 @@
   "motif": "sidomulyo",
   "nomor": 1,
   "file": "sidomulyo 1 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4044,
   "glcm_entropy": 7.944,
   "fractal_dimension": 1.809,
@@ -2711,13 +3072,15 @@
   "lbp_entropy": 0.7947,
   "skor": 61.4,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "sidomulyo",
   "nomor": 10,
   "file": "sidomulyo 10 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4491,
   "glcm_entropy": 6.708,
   "fractal_dimension": 1.849,
@@ -2726,13 +3089,15 @@
   "lbp_entropy": 0.8107,
   "skor": 63.5,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomulyo",
   "nomor": 11,
   "file": "sidomulyo 11 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5166,
   "glcm_entropy": 6.824,
   "fractal_dimension": 1.874,
@@ -2741,13 +3106,15 @@
   "lbp_entropy": 0.7862,
   "skor": 60.9,
   "kelas": "sedang",
-  "warna_tebak": 3,
+  "confidence_motif": 0.3,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "sidomulyo",
   "nomor": 12,
   "file": "sidomulyo 12 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5193,
   "glcm_entropy": 6.764,
   "fractal_dimension": 1.88,
@@ -2756,13 +3123,15 @@
   "lbp_entropy": 0.8366,
   "skor": 62.5,
   "kelas": "sedang",
-  "warna_tebak": 3,
+  "confidence_motif": 0.3,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "sidomulyo",
   "nomor": 13,
   "file": "sidomulyo 13 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5102,
   "glcm_entropy": 7.658,
   "fractal_dimension": 1.874,
@@ -2771,13 +3140,15 @@
   "lbp_entropy": 0.7724,
   "skor": 65.2,
   "kelas": "sedang",
-  "warna_tebak": 3,
+  "confidence_motif": 0.3,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "sidomulyo",
   "nomor": 14,
   "file": "sidomulyo 14 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5282,
   "glcm_entropy": 8.523,
   "fractal_dimension": 1.88,
@@ -2786,6 +3157,7 @@
   "lbp_entropy": 0.7963,
   "skor": 67.0,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -2793,6 +3165,7 @@
   "motif": "sidomulyo",
   "nomor": 15,
   "file": "sidomulyo 15 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5271,
   "glcm_entropy": 8.43,
   "fractal_dimension": 1.879,
@@ -2801,13 +3174,15 @@
   "lbp_entropy": 0.7985,
   "skor": 66.8,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "sidomulyo",
   "nomor": 2,
   "file": "sidomulyo 2 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3421,
   "glcm_entropy": 5.984,
   "fractal_dimension": 1.722,
@@ -2816,13 +3191,15 @@
   "lbp_entropy": 0.758,
   "skor": 51.5,
   "kelas": "sedang",
-  "warna_tebak": 3,
+  "confidence_motif": 0.394,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "sidomulyo",
   "nomor": 3,
   "file": "sidomulyo 3 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3586,
   "glcm_entropy": 6.511,
   "fractal_dimension": 1.725,
@@ -2831,13 +3208,15 @@
   "lbp_entropy": 0.7577,
   "skor": 54.7,
   "kelas": "sedang",
+  "confidence_motif": 0.365,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomulyo",
   "nomor": 4,
   "file": "sidomulyo 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3814,
   "glcm_entropy": 7.245,
   "fractal_dimension": 1.772,
@@ -2846,13 +3225,15 @@
   "lbp_entropy": 0.7831,
   "skor": 58.1,
   "kelas": "sedang",
+  "confidence_motif": 0.327,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomulyo",
   "nomor": 5,
   "file": "sidomulyo 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3788,
   "glcm_entropy": 7.857,
   "fractal_dimension": 1.766,
@@ -2861,13 +3242,15 @@
   "lbp_entropy": 0.7862,
   "skor": 59.1,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.319,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomulyo",
   "nomor": 6,
   "file": "sidomulyo 6 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5049,
   "glcm_entropy": 7.232,
   "fractal_dimension": 1.868,
@@ -2876,13 +3259,15 @@
   "lbp_entropy": 0.7959,
   "skor": 64.0,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomulyo",
   "nomor": 7,
   "file": "sidomulyo 7 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4714,
   "glcm_entropy": 7.733,
   "fractal_dimension": 1.842,
@@ -2891,13 +3276,15 @@
   "lbp_entropy": 0.8336,
   "skor": 65.9,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomulyo",
   "nomor": 8,
   "file": "sidomulyo 8 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4553,
   "glcm_entropy": 7.59,
   "fractal_dimension": 1.853,
@@ -2906,13 +3293,15 @@
   "lbp_entropy": 0.8455,
   "skor": 67.3,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "sidomulyo",
   "nomor": 9,
   "file": "sidomulyo 9 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4487,
   "glcm_entropy": 7.229,
   "fractal_dimension": 1.82,
@@ -2921,13 +3310,15 @@
   "lbp_entropy": 0.7996,
   "skor": 67.6,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "singabarong",
   "nomor": 1,
   "file": "singabarong 1 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3803,
   "glcm_entropy": 7.039,
   "fractal_dimension": 1.789,
@@ -2936,13 +3327,15 @@
   "lbp_entropy": 0.8474,
   "skor": 57.4,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.329,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "singabarong",
   "nomor": 10,
   "file": "singabarong 10 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3064,
   "glcm_entropy": 7.283,
   "fractal_dimension": 1.733,
@@ -2951,13 +3344,15 @@
   "lbp_entropy": 0.8227,
   "skor": 55.0,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.371,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "singabarong",
   "nomor": 11,
   "file": "singabarong 11 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.2998,
   "glcm_entropy": 7.023,
   "fractal_dimension": 1.732,
@@ -2966,28 +3361,32 @@
   "lbp_entropy": 0.8563,
   "skor": 56.5,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.343,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "singabarong",
   "nomor": 12,
   "file": "singabarong 12 rumit.jpg",
-  "edge_density": 0.219,
-  "glcm_entropy": 5.925,
-  "fractal_dimension": 1.671,
-  "component_density": 82.12,
-  "fft_high_ratio": 0.0737,
-  "lbp_entropy": 0.6572,
+  "kategori": "digital",
+  "edge_density": 0.2186,
+  "glcm_entropy": 5.901,
+  "fractal_dimension": 1.67,
+  "component_density": 83.46,
+  "fft_high_ratio": 0.0731,
+  "lbp_entropy": 0.6545,
   "skor": 42.5,
   "kelas": "sedang",
+  "confidence_motif": 0.473,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "singabarong",
   "nomor": 13,
   "file": "singabarong 13 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.35,
   "glcm_entropy": 7.553,
   "fractal_dimension": 1.757,
@@ -2996,6 +3395,7 @@
   "lbp_entropy": 0.8228,
   "skor": 54.7,
   "kelas": "sedang",
+  "confidence_motif": 0.353,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -3003,6 +3403,7 @@
   "motif": "singabarong",
   "nomor": 14,
   "file": "singabarong 14 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.2896,
   "glcm_entropy": 6.978,
   "fractal_dimension": 1.722,
@@ -3011,13 +3412,15 @@
   "lbp_entropy": 0.8049,
   "skor": 53.3,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.383,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "singabarong",
   "nomor": 15,
   "file": "singabarong 15 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3075,
   "glcm_entropy": 7.355,
   "fractal_dimension": 1.717,
@@ -3026,13 +3429,15 @@
   "lbp_entropy": 0.8001,
   "skor": 51.2,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.399,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "singabarong",
   "nomor": 2,
   "file": "singabarong 2 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3494,
   "glcm_entropy": 7.159,
   "fractal_dimension": 1.762,
@@ -3041,6 +3446,7 @@
   "lbp_entropy": 0.7517,
   "skor": 55.3,
   "kelas": "sedang",
+  "confidence_motif": 0.362,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -3048,6 +3454,7 @@
   "motif": "singabarong",
   "nomor": 3,
   "file": "singabarong 3 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3474,
   "glcm_entropy": 7.772,
   "fractal_dimension": 1.761,
@@ -3056,28 +3463,32 @@
   "lbp_entropy": 0.7409,
   "skor": 56.8,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.351,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "singabarong",
   "nomor": 4,
   "file": "singabarong 4 rumit.jpg",
-  "edge_density": 0.2709,
-  "glcm_entropy": 6.545,
+  "kategori": "digital",
+  "edge_density": 0.2703,
+  "glcm_entropy": 6.534,
   "fractal_dimension": 1.696,
-  "component_density": 100.36,
-  "fft_high_ratio": 0.0984,
-  "lbp_entropy": 0.7577,
-  "skor": 49.8,
+  "component_density": 102.13,
+  "fft_high_ratio": 0.0979,
+  "lbp_entropy": 0.7539,
+  "skor": 49.9,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.41,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "singabarong",
   "nomor": 5,
   "file": "singabarong 5 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4055,
   "glcm_entropy": 8.005,
   "fractal_dimension": 1.8,
@@ -3086,13 +3497,15 @@
   "lbp_entropy": 0.8211,
   "skor": 63.1,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.378,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "singabarong",
   "nomor": 6,
   "file": "singabarong 6 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.2844,
   "glcm_entropy": 7.293,
   "fractal_dimension": 1.723,
@@ -3101,28 +3514,32 @@
   "lbp_entropy": 0.8465,
   "skor": 54.7,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.363,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "singabarong",
   "nomor": 7,
   "file": "singabarong 7 rumit.jpg",
-  "edge_density": 0.3356,
-  "glcm_entropy": 7.955,
+  "kategori": "foto",
+  "edge_density": 0.3355,
+  "glcm_entropy": 7.938,
   "fractal_dimension": 1.745,
-  "component_density": 98.83,
-  "fft_high_ratio": 0.2189,
-  "lbp_entropy": 0.8592,
-  "skor": 61.6,
+  "component_density": 98.48,
+  "fft_high_ratio": 0.217,
+  "lbp_entropy": 0.8582,
+  "skor": 61.5,
   "kelas": "sedang",
-  "warna_tebak": 3,
+  "confidence_motif": 0.438,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "singabarong",
   "nomor": 8,
   "file": "singabarong 8 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3808,
   "glcm_entropy": 6.736,
   "fractal_dimension": 1.775,
@@ -3131,28 +3548,32 @@
   "lbp_entropy": 0.799,
   "skor": 58.0,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.39,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "singabarong",
   "nomor": 9,
   "file": "singabarong 9 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3854,
-  "glcm_entropy": 7.867,
+  "glcm_entropy": 7.86,
   "fractal_dimension": 1.789,
-  "component_density": 42.64,
-  "fft_high_ratio": 0.0925,
-  "lbp_entropy": 0.789,
-  "skor": 59.5,
+  "component_density": 44.27,
+  "fft_high_ratio": 0.092,
+  "lbp_entropy": 0.7877,
+  "skor": 59.6,
   "kelas": "sedang",
+  "confidence_motif": 0.311,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "srikraton",
   "nomor": 1,
   "file": "srikraton 1 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.6234,
   "glcm_entropy": 9.014,
   "fractal_dimension": 1.939,
@@ -3161,13 +3582,15 @@
   "lbp_entropy": 0.8225,
   "skor": 70.9,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.33,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "srikraton",
   "nomor": 10,
   "file": "srikraton 10 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.2585,
   "glcm_entropy": 6.474,
   "fractal_dimension": 1.713,
@@ -3176,6 +3599,7 @@
   "lbp_entropy": 0.7807,
   "skor": 54.4,
   "kelas": "sedang",
+  "confidence_motif": 0.318,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -3183,6 +3607,7 @@
   "motif": "srikraton",
   "nomor": 11,
   "file": "srikraton 11 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5514,
   "glcm_entropy": 8.359,
   "fractal_dimension": 1.907,
@@ -3191,13 +3616,15 @@
   "lbp_entropy": 0.8245,
   "skor": 68.7,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.361,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "srikraton",
   "nomor": 12,
   "file": "srikraton 12 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4964,
   "glcm_entropy": 7.934,
   "fractal_dimension": 1.885,
@@ -3206,13 +3633,15 @@
   "lbp_entropy": 0.793,
   "skor": 66.7,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "srikraton",
   "nomor": 13,
   "file": "srikraton 13 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.6029,
   "glcm_entropy": 9.117,
   "fractal_dimension": 1.946,
@@ -3221,13 +3650,15 @@
   "lbp_entropy": 0.8266,
   "skor": 72.3,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.367,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "srikraton",
   "nomor": 14,
   "file": "srikraton 14 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.526,
   "glcm_entropy": 7.64,
   "fractal_dimension": 1.915,
@@ -3236,13 +3667,15 @@
   "lbp_entropy": 0.8409,
   "skor": 70.2,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.389,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "srikraton",
   "nomor": 15,
   "file": "srikraton 15 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5888,
   "glcm_entropy": 8.522,
   "fractal_dimension": 1.915,
@@ -3251,13 +3684,15 @@
   "lbp_entropy": 0.8219,
   "skor": 66.6,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "srikraton",
   "nomor": 2,
   "file": "srikraton 2 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3166,
   "glcm_entropy": 6.116,
   "fractal_dimension": 1.765,
@@ -3266,13 +3701,15 @@
   "lbp_entropy": 0.83,
   "skor": 54.3,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.396,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "srikraton",
   "nomor": 3,
   "file": "srikraton 3 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5008,
   "glcm_entropy": 7.794,
   "fractal_dimension": 1.891,
@@ -3281,13 +3718,15 @@
   "lbp_entropy": 0.772,
   "skor": 67.9,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "srikraton",
   "nomor": 4,
   "file": "srikraton 4 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5253,
   "glcm_entropy": 8.276,
   "fractal_dimension": 1.892,
@@ -3296,13 +3735,15 @@
   "lbp_entropy": 0.7828,
   "skor": 65.2,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.3,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "srikraton",
   "nomor": 5,
   "file": "srikraton 5 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5251,
   "glcm_entropy": 7.88,
   "fractal_dimension": 1.867,
@@ -3311,13 +3752,15 @@
   "lbp_entropy": 0.7629,
   "skor": 66.1,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "srikraton",
   "nomor": 6,
   "file": "srikraton 6 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5408,
   "glcm_entropy": 8.149,
   "fractal_dimension": 1.879,
@@ -3326,13 +3769,15 @@
   "lbp_entropy": 0.8165,
   "skor": 66.3,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "srikraton",
   "nomor": 7,
   "file": "srikraton 7 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4244,
   "glcm_entropy": 6.606,
   "fractal_dimension": 1.858,
@@ -3341,13 +3786,15 @@
   "lbp_entropy": 0.7901,
   "skor": 61.9,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "srikraton",
   "nomor": 8,
   "file": "srikraton 8 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3714,
   "glcm_entropy": 6.477,
   "fractal_dimension": 1.845,
@@ -3356,6 +3803,7 @@
   "lbp_entropy": 0.8219,
   "skor": 62.6,
   "kelas": "sedang",
+  "confidence_motif": 0.487,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -3363,6 +3811,7 @@
   "motif": "srikraton",
   "nomor": 9,
   "file": "srikraton 9 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.6079,
   "glcm_entropy": 6.725,
   "fractal_dimension": 1.915,
@@ -3371,6 +3820,7 @@
   "lbp_entropy": 0.7123,
   "skor": 62.9,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -3378,6 +3828,7 @@
   "motif": "tribusono",
   "nomor": 1,
   "file": "tribusono 1 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.478,
   "glcm_entropy": 8.26,
   "fractal_dimension": 1.889,
@@ -3386,13 +3837,15 @@
   "lbp_entropy": 0.8109,
   "skor": 70.9,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.335,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tribusono",
   "nomor": 10,
   "file": "tribusono 10 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.423,
   "glcm_entropy": 8.942,
   "fractal_dimension": 1.86,
@@ -3401,13 +3854,15 @@
   "lbp_entropy": 0.8671,
   "skor": 74.0,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.353,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tribusono",
   "nomor": 11,
   "file": "tribusono 11 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4783,
   "glcm_entropy": 8.174,
   "fractal_dimension": 1.878,
@@ -3416,13 +3871,15 @@
   "lbp_entropy": 0.7944,
   "skor": 68.8,
   "kelas": "rumit",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.3,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "tribusono",
   "nomor": 12,
   "file": "tribusono 12 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5707,
   "glcm_entropy": 8.851,
   "fractal_dimension": 1.925,
@@ -3431,13 +3888,15 @@
   "lbp_entropy": 0.8287,
   "skor": 72.3,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.345,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "tribusono",
   "nomor": 13,
   "file": "tribusono 13 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4814,
   "glcm_entropy": 8.247,
   "fractal_dimension": 1.89,
@@ -3446,13 +3905,15 @@
   "lbp_entropy": 0.8361,
   "skor": 69.0,
   "kelas": "rumit",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "tribusono",
   "nomor": 14,
   "file": "tribusono 14 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5901,
   "glcm_entropy": 8.5,
   "fractal_dimension": 1.944,
@@ -3461,13 +3922,15 @@
   "lbp_entropy": 0.8521,
   "skor": 74.1,
   "kelas": "rumit",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.47,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tribusono",
   "nomor": 15,
   "file": "tribusono 15 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5956,
   "glcm_entropy": 9.337,
   "fractal_dimension": 1.942,
@@ -3476,13 +3939,15 @@
   "lbp_entropy": 0.8702,
   "skor": 80.4,
   "kelas": "rumit",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.576,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tribusono",
   "nomor": 2,
   "file": "tribusono 2 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5516,
   "glcm_entropy": 8.121,
   "fractal_dimension": 1.896,
@@ -3491,13 +3956,15 @@
   "lbp_entropy": 0.8183,
   "skor": 70.2,
   "kelas": "rumit",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.379,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tribusono",
   "nomor": 3,
   "file": "tribusono 3 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5719,
   "glcm_entropy": 9.015,
   "fractal_dimension": 1.928,
@@ -3506,13 +3973,15 @@
   "lbp_entropy": 0.8526,
   "skor": 74.7,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.431,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "tribusono",
   "nomor": 4,
   "file": "tribusono 4 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4856,
   "glcm_entropy": 7.812,
   "fractal_dimension": 1.876,
@@ -3521,13 +3990,15 @@
   "lbp_entropy": 0.7713,
   "skor": 68.9,
   "kelas": "rumit",
+  "confidence_motif": 0.3,
   "warna_tebak": 7,
-  "warna_tanpa_dasar": 5
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "tribusono",
   "nomor": 5,
   "file": "tribusono 5 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5345,
   "glcm_entropy": 7.943,
   "fractal_dimension": 1.896,
@@ -3536,6 +4007,7 @@
   "lbp_entropy": 0.8103,
   "skor": 70.9,
   "kelas": "rumit",
+  "confidence_motif": 0.394,
   "warna_tebak": 4,
   "warna_tanpa_dasar": 4
  },
@@ -3543,6 +4015,7 @@
   "motif": "tribusono",
   "nomor": 6,
   "file": "tribusono 6 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.602,
   "glcm_entropy": 9.2,
   "fractal_dimension": 1.932,
@@ -3551,13 +4024,15 @@
   "lbp_entropy": 0.8611,
   "skor": 75.3,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.459,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tribusono",
   "nomor": 7,
   "file": "tribusono 7 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.493,
   "glcm_entropy": 8.591,
   "fractal_dimension": 1.897,
@@ -3566,13 +4041,15 @@
   "lbp_entropy": 0.8419,
   "skor": 75.7,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.4,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tribusono",
   "nomor": 8,
   "file": "tribusono 8 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5178,
   "glcm_entropy": 8.312,
   "fractal_dimension": 1.913,
@@ -3581,6 +4058,7 @@
   "lbp_entropy": 0.8174,
   "skor": 72.3,
   "kelas": "rumit",
+  "confidence_motif": 0.32,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -3588,6 +4066,7 @@
   "motif": "tribusono",
   "nomor": 9,
   "file": "tribusono 9 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4232,
   "glcm_entropy": 8.938,
   "fractal_dimension": 1.86,
@@ -3596,28 +4075,32 @@
   "lbp_entropy": 0.8642,
   "skor": 73.8,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.352,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tujuhrupa",
   "nomor": 1,
   "file": "tujuhrupa 1 rumit.jpg",
-  "edge_density": 0.3558,
-  "glcm_entropy": 7.733,
-  "fractal_dimension": 1.773,
-  "component_density": 33.92,
-  "fft_high_ratio": 0.1438,
-  "lbp_entropy": 0.8212,
+  "kategori": "foto",
+  "edge_density": 0.3557,
+  "glcm_entropy": 7.721,
+  "fractal_dimension": 1.772,
+  "component_density": 33.85,
+  "fft_high_ratio": 0.143,
+  "lbp_entropy": 0.819,
   "skor": 56.5,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.37,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "tujuhrupa",
   "nomor": 10,
   "file": "tujuhrupa 10 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.6055,
   "glcm_entropy": 8.542,
   "fractal_dimension": 1.877,
@@ -3626,13 +4109,15 @@
   "lbp_entropy": 0.7573,
   "skor": 66.4,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.3,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "tujuhrupa",
   "nomor": 11,
   "file": "tujuhrupa 11 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5153,
   "glcm_entropy": 8.599,
   "fractal_dimension": 1.826,
@@ -3641,13 +4126,15 @@
   "lbp_entropy": 0.727,
   "skor": 65.4,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.3,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "tujuhrupa",
   "nomor": 12,
   "file": "tujuhrupa 12 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.454,
   "glcm_entropy": 7.312,
   "fractal_dimension": 1.82,
@@ -3656,6 +4143,7 @@
   "lbp_entropy": 0.742,
   "skor": 63.9,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 7,
   "warna_tanpa_dasar": 7
  },
@@ -3663,6 +4151,7 @@
   "motif": "tujuhrupa",
   "nomor": 13,
   "file": "tujuhrupa 13 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.436,
   "glcm_entropy": 5.295,
   "fractal_dimension": 1.801,
@@ -3671,13 +4160,15 @@
   "lbp_entropy": 0.7141,
   "skor": 57.9,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "tujuhrupa",
   "nomor": 14,
   "file": "tujuhrupa 14 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4044,
   "glcm_entropy": 7.272,
   "fractal_dimension": 1.785,
@@ -3686,6 +4177,7 @@
   "lbp_entropy": 0.7313,
   "skor": 59.2,
   "kelas": "sedang",
+  "confidence_motif": 0.303,
   "warna_tebak": 7,
   "warna_tanpa_dasar": 7
  },
@@ -3693,6 +4185,7 @@
   "motif": "tujuhrupa",
   "nomor": 15,
   "file": "tujuhrupa 15 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4607,
   "glcm_entropy": 7.48,
   "fractal_dimension": 1.829,
@@ -3701,21 +4194,24 @@
   "lbp_entropy": 0.7539,
   "skor": 64.9,
   "kelas": "sedang",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.3,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "tujuhrupa",
   "nomor": 2,
   "file": "tujuhrupa 2 rumit.jpg",
-  "edge_density": 0.3914,
-  "glcm_entropy": 6.018,
-  "fractal_dimension": 1.816,
-  "component_density": 63.28,
-  "fft_high_ratio": 0.1447,
-  "lbp_entropy": 0.8277,
-  "skor": 58.8,
+  "kategori": "foto",
+  "edge_density": 0.391,
+  "glcm_entropy": 6.006,
+  "fractal_dimension": 1.815,
+  "component_density": 67.71,
+  "fft_high_ratio": 0.1435,
+  "lbp_entropy": 0.8257,
+  "skor": 59.0,
   "kelas": "sedang",
+  "confidence_motif": 0.344,
   "warna_tebak": 4,
   "warna_tanpa_dasar": 4
  },
@@ -3723,44 +4219,50 @@
   "motif": "tujuhrupa",
   "nomor": 3,
   "file": "tujuhrupa 3 rumit.jpg",
-  "edge_density": 0.4387,
-  "glcm_entropy": 8.104,
+  "kategori": "foto",
+  "edge_density": 0.4391,
+  "glcm_entropy": 8.087,
   "fractal_dimension": 1.841,
-  "component_density": 41.1,
-  "fft_high_ratio": 0.2242,
-  "lbp_entropy": 0.8493,
-  "skor": 67.5,
+  "component_density": 43.29,
+  "fft_high_ratio": 0.2227,
+  "lbp_entropy": 0.8484,
+  "skor": 67.6,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
- },
- {
-  "motif": "tujuhrupa",
-  "nomor": 4,
-  "file": "tujuhrupa 4 rumit.jpg",
-  "edge_density": 0.4271,
-  "glcm_entropy": 8.018,
-  "fractal_dimension": 1.831,
-  "component_density": 41.75,
-  "fft_high_ratio": 0.22,
-  "lbp_entropy": 0.8589,
-  "skor": 66.3,
-  "kelas": "sedang",
+  "confidence_motif": 0.344,
   "warna_tebak": 7,
   "warna_tanpa_dasar": 7
  },
  {
   "motif": "tujuhrupa",
+  "nomor": 4,
+  "file": "tujuhrupa 4 rumit.jpg",
+  "kategori": "foto",
+  "edge_density": 0.427,
+  "glcm_entropy": 7.998,
+  "fractal_dimension": 1.831,
+  "component_density": 43.95,
+  "fft_high_ratio": 0.2183,
+  "lbp_entropy": 0.8583,
+  "skor": 66.3,
+  "kelas": "sedang",
+  "confidence_motif": 0.356,
+  "warna_tebak": 9,
+  "warna_tanpa_dasar": 9
+ },
+ {
+  "motif": "tujuhrupa",
   "nomor": 5,
   "file": "tujuhrupa 5 rumit.jpg",
-  "edge_density": 0.4591,
-  "glcm_entropy": 8.322,
+  "kategori": "foto",
+  "edge_density": 0.4588,
+  "glcm_entropy": 8.303,
   "fractal_dimension": 1.851,
-  "component_density": 29.68,
-  "fft_high_ratio": 0.2582,
-  "lbp_entropy": 0.8593,
+  "component_density": 30.92,
+  "fft_high_ratio": 0.2563,
+  "lbp_entropy": 0.8588,
   "skor": 69.0,
   "kelas": "rumit",
+  "confidence_motif": 0.354,
   "warna_tebak": 7,
   "warna_tanpa_dasar": 7
  },
@@ -3768,44 +4270,50 @@
   "motif": "tujuhrupa",
   "nomor": 6,
   "file": "tujuhrupa 6 rumit.jpg",
-  "edge_density": 0.461,
-  "glcm_entropy": 8.317,
+  "kategori": "foto",
+  "edge_density": 0.4616,
+  "glcm_entropy": 8.297,
   "fractal_dimension": 1.852,
-  "component_density": 33.6,
-  "fft_high_ratio": 0.2564,
-  "lbp_entropy": 0.8581,
-  "skor": 69.2,
+  "component_density": 30.6,
+  "fft_high_ratio": 0.2546,
+  "lbp_entropy": 0.8577,
+  "skor": 68.9,
   "kelas": "rumit",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.353,
+  "warna_tebak": 7,
+  "warna_tanpa_dasar": 7
  },
  {
   "motif": "tujuhrupa",
   "nomor": 7,
   "file": "tujuhrupa 7 rumit.jpg",
-  "edge_density": 0.3349,
-  "glcm_entropy": 7.312,
+  "kategori": "foto",
+  "edge_density": 0.335,
+  "glcm_entropy": 7.299,
   "fractal_dimension": 1.753,
-  "component_density": 34.58,
-  "fft_high_ratio": 0.1221,
-  "lbp_entropy": 0.8226,
-  "skor": 53.3,
+  "component_density": 36.78,
+  "fft_high_ratio": 0.1212,
+  "lbp_entropy": 0.8205,
+  "skor": 53.4,
   "kelas": "sedang",
-  "warna_tebak": 5,
-  "warna_tanpa_dasar": 5
+  "confidence_motif": 0.378,
+  "warna_tebak": 8,
+  "warna_tanpa_dasar": 8
  },
  {
   "motif": "tujuhrupa",
   "nomor": 8,
   "file": "tujuhrupa 8 rumit.jpg",
-  "edge_density": 0.3934,
-  "glcm_entropy": 6.3,
-  "fractal_dimension": 1.814,
-  "component_density": 75.03,
-  "fft_high_ratio": 0.1545,
-  "lbp_entropy": 0.846,
-  "skor": 60.6,
+  "kategori": "foto",
+  "edge_density": 0.3933,
+  "glcm_entropy": 6.288,
+  "fractal_dimension": 1.815,
+  "component_density": 74.22,
+  "fft_high_ratio": 0.1529,
+  "lbp_entropy": 0.8447,
+  "skor": 60.4,
   "kelas": "sedang",
+  "confidence_motif": 0.346,
   "warna_tebak": 5,
   "warna_tanpa_dasar": 5
  },
@@ -3813,6 +4321,7 @@
   "motif": "tujuhrupa",
   "nomor": 9,
   "file": "tujuhrupa 9 rumit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5824,
   "glcm_entropy": 9.024,
   "fractal_dimension": 1.879,
@@ -3821,13 +4330,15 @@
   "lbp_entropy": 0.8501,
   "skor": 75.0,
   "kelas": "rumit",
-  "warna_tebak": 6,
-  "warna_tanpa_dasar": 6
+  "confidence_motif": 0.451,
+  "warna_tebak": 9,
+  "warna_tanpa_dasar": 9
  },
  {
   "motif": "tuntrum",
   "nomor": 1,
   "file": "tuntrum 1 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3907,
   "glcm_entropy": 6.991,
   "fractal_dimension": 1.792,
@@ -3836,13 +4347,15 @@
   "lbp_entropy": 0.8567,
   "skor": 68.7,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.389,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "tuntrum",
   "nomor": 10,
   "file": "tuntrum 10 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5742,
   "glcm_entropy": 8.569,
   "fractal_dimension": 1.938,
@@ -3851,6 +4364,7 @@
   "lbp_entropy": 0.8047,
   "skor": 77.8,
   "kelas": "rumit",
+  "confidence_motif": 0.574,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -3858,6 +4372,7 @@
   "motif": "tuntrum",
   "nomor": 11,
   "file": "tuntrum 11 sederhana.jpg",
+  "kategori": "foto",
   "edge_density": 0.28,
   "glcm_entropy": 6.558,
   "fractal_dimension": 1.697,
@@ -3866,13 +4381,15 @@
   "lbp_entropy": 0.8263,
   "skor": 54.4,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.508,
+  "warna_tebak": 6,
+  "warna_tanpa_dasar": 6
  },
  {
   "motif": "tuntrum",
   "nomor": 12,
   "file": "tuntrum 12 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.597,
   "glcm_entropy": 7.272,
   "fractal_dimension": 1.934,
@@ -3881,13 +4398,15 @@
   "lbp_entropy": 0.8634,
   "skor": 71.8,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.517,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "tuntrum",
   "nomor": 13,
   "file": "tuntrum 13 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.6141,
   "glcm_entropy": 7.765,
   "fractal_dimension": 1.957,
@@ -3896,6 +4415,7 @@
   "lbp_entropy": 0.8594,
   "skor": 75.4,
   "kelas": "rumit",
+  "confidence_motif": 0.557,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -3903,6 +4423,7 @@
   "motif": "tuntrum",
   "nomor": 14,
   "file": "tuntrum 14 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4034,
   "glcm_entropy": 5.785,
   "fractal_dimension": 1.803,
@@ -3911,13 +4432,15 @@
   "lbp_entropy": 0.8113,
   "skor": 65.3,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "tuntrum",
   "nomor": 15,
   "file": "tuntrum 15 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3726,
   "glcm_entropy": 7.697,
   "fractal_dimension": 1.793,
@@ -3926,13 +4449,15 @@
   "lbp_entropy": 0.818,
   "skor": 67.1,
   "kelas": "sedang",
-  "warna_tebak": 4,
-  "warna_tanpa_dasar": 4
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "tuntrum",
   "nomor": 2,
   "file": "tuntrum 2 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.55,
   "glcm_entropy": 8.11,
   "fractal_dimension": 1.889,
@@ -3941,13 +4466,15 @@
   "lbp_entropy": 0.7956,
   "skor": 76.6,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "tuntrum",
   "nomor": 3,
   "file": "tuntrum 3 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3591,
   "glcm_entropy": 7.135,
   "fractal_dimension": 1.734,
@@ -3956,13 +4483,15 @@
   "lbp_entropy": 0.7644,
   "skor": 61.1,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.309,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "tuntrum",
   "nomor": 4,
   "file": "tuntrum 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5998,
   "glcm_entropy": 7.761,
   "fractal_dimension": 1.948,
@@ -3971,13 +4500,15 @@
   "lbp_entropy": 0.8532,
   "skor": 73.2,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.501,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "tuntrum",
   "nomor": 5,
   "file": "tuntrum 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5825,
   "glcm_entropy": 8.497,
   "fractal_dimension": 1.94,
@@ -3986,6 +4517,7 @@
   "lbp_entropy": 0.7933,
   "skor": 71.8,
   "kelas": "rumit",
+  "confidence_motif": 0.398,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -3993,6 +4525,7 @@
   "motif": "tuntrum",
   "nomor": 6,
   "file": "tuntrum 6 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.6208,
   "glcm_entropy": 7.348,
   "fractal_dimension": 1.942,
@@ -4001,6 +4534,7 @@
   "lbp_entropy": 0.8662,
   "skor": 74.6,
   "kelas": "rumit",
+  "confidence_motif": 0.563,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4008,6 +4542,7 @@
   "motif": "tuntrum",
   "nomor": 7,
   "file": "tuntrum 7 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4216,
   "glcm_entropy": 5.938,
   "fractal_dimension": 1.819,
@@ -4016,13 +4551,15 @@
   "lbp_entropy": 0.826,
   "skor": 67.4,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "tuntrum",
   "nomor": 8,
   "file": "tuntrum 8 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4215,
   "glcm_entropy": 5.889,
   "fractal_dimension": 1.819,
@@ -4031,13 +4568,15 @@
   "lbp_entropy": 0.8223,
   "skor": 67.2,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "tuntrum",
   "nomor": 9,
   "file": "tuntrum 9 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.6043,
   "glcm_entropy": 8.236,
   "fractal_dimension": 1.935,
@@ -4046,6 +4585,7 @@
   "lbp_entropy": 0.8585,
   "skor": 81.5,
   "kelas": "rumit",
+  "confidence_motif": 0.56,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4053,6 +4593,7 @@
   "motif": "wahyutumurun",
   "nomor": 1,
   "file": "wahyu_tumurun 1 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4322,
   "glcm_entropy": 7.803,
   "fractal_dimension": 1.809,
@@ -4061,13 +4602,15 @@
   "lbp_entropy": 0.797,
   "skor": 62.8,
   "kelas": "sedang",
-  "warna_tebak": 3,
+  "confidence_motif": 0.3,
+  "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
  {
   "motif": "wahyutumurun",
   "nomor": 10,
   "file": "wahyu_tumurun 10 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3235,
   "glcm_entropy": 7.419,
   "fractal_dimension": 1.82,
@@ -4076,13 +4619,15 @@
   "lbp_entropy": 0.8318,
   "skor": 70.3,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.53,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "wahyutumurun",
   "nomor": 11,
   "file": "wahyu_tumurun 11 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5215,
   "glcm_entropy": 8.118,
   "fractal_dimension": 1.881,
@@ -4091,13 +4636,15 @@
   "lbp_entropy": 0.8507,
   "skor": 65.9,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 4,
+  "warna_tanpa_dasar": 4
  },
  {
   "motif": "wahyutumurun",
   "nomor": 12,
   "file": "wahyu_tumurun 12 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4804,
   "glcm_entropy": 7.374,
   "fractal_dimension": 1.845,
@@ -4106,6 +4653,7 @@
   "lbp_entropy": 0.799,
   "skor": 63.0,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -4113,6 +4661,7 @@
   "motif": "wahyutumurun",
   "nomor": 13,
   "file": "wahyu_tumurun 13 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4573,
   "glcm_entropy": 8.098,
   "fractal_dimension": 1.826,
@@ -4121,13 +4670,15 @@
   "lbp_entropy": 0.8487,
   "skor": 69.4,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 5,
+  "warna_tanpa_dasar": 5
  },
  {
   "motif": "wahyutumurun",
   "nomor": 14,
   "file": "wahyu_tumurun 14 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4376,
   "glcm_entropy": 9.183,
   "fractal_dimension": 1.871,
@@ -4136,6 +4687,7 @@
   "lbp_entropy": 0.8697,
   "skor": 83.2,
   "kelas": "rumit",
+  "confidence_motif": 0.489,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4143,6 +4695,7 @@
   "motif": "wahyutumurun",
   "nomor": 15,
   "file": "wahyu_tumurun 15 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3855,
   "glcm_entropy": 6.55,
   "fractal_dimension": 1.78,
@@ -4151,13 +4704,15 @@
   "lbp_entropy": 0.7983,
   "skor": 56.4,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.4,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "wahyutumurun",
   "nomor": 2,
   "file": "wahyu_tumurun 2 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3727,
   "glcm_entropy": 7.549,
   "fractal_dimension": 1.757,
@@ -4166,13 +4721,15 @@
   "lbp_entropy": 0.7753,
   "skor": 56.3,
   "kelas": "sedang",
+  "confidence_motif": 0.332,
   "warna_tebak": 3,
-  "warna_tanpa_dasar": 2
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "wahyutumurun",
   "nomor": 3,
   "file": "wahyu_tumurun 3 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.5822,
   "glcm_entropy": 8.181,
   "fractal_dimension": 1.932,
@@ -4181,6 +4738,7 @@
   "lbp_entropy": 0.8165,
   "skor": 68.6,
   "kelas": "rumit",
+  "confidence_motif": 0.342,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4188,6 +4746,7 @@
   "motif": "wahyutumurun",
   "nomor": 4,
   "file": "wahyu_tumurun 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5376,
   "glcm_entropy": 9.014,
   "fractal_dimension": 1.922,
@@ -4196,6 +4755,7 @@
   "lbp_entropy": 0.8521,
   "skor": 78.2,
   "kelas": "rumit",
+  "confidence_motif": 0.56,
   "warna_tebak": 6,
   "warna_tanpa_dasar": 6
  },
@@ -4203,6 +4763,7 @@
   "motif": "wahyutumurun",
   "nomor": 5,
   "file": "wahyu_tumurun 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.552,
   "glcm_entropy": 8.503,
   "fractal_dimension": 1.912,
@@ -4211,6 +4772,7 @@
   "lbp_entropy": 0.8139,
   "skor": 72.6,
   "kelas": "rumit",
+  "confidence_motif": 0.441,
   "warna_tebak": 6,
   "warna_tanpa_dasar": 6
  },
@@ -4218,6 +4780,7 @@
   "motif": "wahyutumurun",
   "nomor": 6,
   "file": "wahyu_tumurun 6 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4963,
   "glcm_entropy": 7.975,
   "fractal_dimension": 1.865,
@@ -4226,13 +4789,15 @@
   "lbp_entropy": 0.8521,
   "skor": 66.1,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.31,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "wahyutumurun",
   "nomor": 7,
   "file": "wahyu_tumurun 7 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.6652,
   "glcm_entropy": 7.986,
   "fractal_dimension": 1.942,
@@ -4241,6 +4806,7 @@
   "lbp_entropy": 0.8018,
   "skor": 70.3,
   "kelas": "rumit",
+  "confidence_motif": 0.424,
   "warna_tebak": 3,
   "warna_tanpa_dasar": 3
  },
@@ -4248,6 +4814,7 @@
   "motif": "wahyutumurun",
   "nomor": 8,
   "file": "wahyu_tumurun 8 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.3727,
   "glcm_entropy": 6.843,
   "fractal_dimension": 1.802,
@@ -4256,6 +4823,7 @@
   "lbp_entropy": 0.8446,
   "skor": 62.6,
   "kelas": "sedang",
+  "confidence_motif": 0.613,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4263,6 +4831,7 @@
   "motif": "wahyutumurun",
   "nomor": 9,
   "file": "wahyu_tumurun 9 sulit.jpg",
+  "kategori": "foto",
   "edge_density": 0.4443,
   "glcm_entropy": 8.636,
   "fractal_dimension": 1.859,
@@ -4271,13 +4840,15 @@
   "lbp_entropy": 0.8459,
   "skor": 77.8,
   "kelas": "rumit",
-  "warna_tebak": 1,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.331,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "wirasat",
   "nomor": 1,
   "file": "wirasat 1 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5015,
   "glcm_entropy": 6.433,
   "fractal_dimension": 1.894,
@@ -4286,6 +4857,7 @@
   "lbp_entropy": 0.8106,
   "skor": 73.0,
   "kelas": "rumit",
+  "confidence_motif": 0.384,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4293,6 +4865,7 @@
   "motif": "wirasat",
   "nomor": 10,
   "file": "wirasat 10 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5445,
   "glcm_entropy": 8.13,
   "fractal_dimension": 1.919,
@@ -4301,13 +4874,15 @@
   "lbp_entropy": 0.8475,
   "skor": 71.2,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.371,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "wirasat",
   "nomor": 11,
   "file": "wirasat 11 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4496,
   "glcm_entropy": 7.223,
   "fractal_dimension": 1.879,
@@ -4316,13 +4891,15 @@
   "lbp_entropy": 0.775,
   "skor": 73.1,
   "kelas": "rumit",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "wirasat",
   "nomor": 12,
   "file": "wirasat 12 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3811,
   "glcm_entropy": 6.149,
   "fractal_dimension": 1.826,
@@ -4331,13 +4908,15 @@
   "lbp_entropy": 0.838,
   "skor": 72.2,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.513,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "wirasat",
   "nomor": 13,
   "file": "wirasat 13 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4282,
   "glcm_entropy": 6.189,
   "fractal_dimension": 1.847,
@@ -4346,6 +4925,7 @@
   "lbp_entropy": 0.8328,
   "skor": 65.8,
   "kelas": "sedang",
+  "confidence_motif": 0.315,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4353,6 +4933,7 @@
   "motif": "wirasat",
   "nomor": 14,
   "file": "wirasat 14 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4507,
   "glcm_entropy": 7.744,
   "fractal_dimension": 1.853,
@@ -4361,13 +4942,15 @@
   "lbp_entropy": 0.8128,
   "skor": 70.0,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "wirasat",
   "nomor": 15,
   "file": "wirasat 15 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3053,
   "glcm_entropy": 6.931,
   "fractal_dimension": 1.761,
@@ -4376,6 +4959,7 @@
   "lbp_entropy": 0.7982,
   "skor": 55.0,
   "kelas": "sedang",
+  "confidence_motif": 0.37,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4383,6 +4967,7 @@
   "motif": "wirasat",
   "nomor": 2,
   "file": "wirasat 2 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3878,
   "glcm_entropy": 6.157,
   "fractal_dimension": 1.833,
@@ -4391,13 +4976,15 @@
   "lbp_entropy": 0.8359,
   "skor": 72.7,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.501,
+  "warna_tebak": 1,
+  "warna_tanpa_dasar": 1
  },
  {
   "motif": "wirasat",
   "nomor": 3,
   "file": "wirasat 3 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5645,
   "glcm_entropy": 7.985,
   "fractal_dimension": 1.921,
@@ -4406,13 +4993,15 @@
   "lbp_entropy": 0.7801,
   "skor": 66.0,
   "kelas": "sedang",
-  "warna_tebak": 1,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "wirasat",
   "nomor": 4,
   "file": "wirasat 4 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.5464,
   "glcm_entropy": 8.905,
   "fractal_dimension": 1.912,
@@ -4421,13 +5010,15 @@
   "lbp_entropy": 0.8656,
   "skor": 72.0,
   "kelas": "rumit",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.356,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "wirasat",
   "nomor": 5,
   "file": "wirasat 5 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3985,
   "glcm_entropy": 5.675,
   "fractal_dimension": 1.824,
@@ -4436,13 +5027,15 @@
   "lbp_entropy": 0.7888,
   "skor": 61.9,
   "kelas": "sedang",
-  "warna_tebak": 1,
-  "warna_tanpa_dasar": 1
+  "confidence_motif": 0.3,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "wirasat",
   "nomor": 6,
   "file": "wirasat 6 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3121,
   "glcm_entropy": 7.44,
   "fractal_dimension": 1.769,
@@ -4451,13 +5044,15 @@
   "lbp_entropy": 0.8488,
   "skor": 62.7,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.309,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  },
  {
   "motif": "wirasat",
   "nomor": 7,
   "file": "wirasat 7 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3217,
   "glcm_entropy": 7.537,
   "fractal_dimension": 1.744,
@@ -4466,6 +5061,7 @@
   "lbp_entropy": 0.8497,
   "skor": 62.8,
   "kelas": "sedang",
+  "confidence_motif": 0.3,
   "warna_tebak": 2,
   "warna_tanpa_dasar": 2
  },
@@ -4473,6 +5069,7 @@
   "motif": "wirasat",
   "nomor": 8,
   "file": "wirasat 8 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.3298,
   "glcm_entropy": 6.992,
   "fractal_dimension": 1.774,
@@ -4481,13 +5078,15 @@
   "lbp_entropy": 0.8183,
   "skor": 62.1,
   "kelas": "sedang",
-  "warna_tebak": 3,
-  "warna_tanpa_dasar": 3
+  "confidence_motif": 0.3,
+  "warna_tebak": 2,
+  "warna_tanpa_dasar": 2
  },
  {
   "motif": "wirasat",
   "nomor": 9,
   "file": "wirasat 9 sedang.jpg",
+  "kategori": "foto",
   "edge_density": 0.4681,
   "glcm_entropy": 6.927,
   "fractal_dimension": 1.851,
@@ -4496,7 +5095,8 @@
   "lbp_entropy": 0.8116,
   "skor": 65.4,
   "kelas": "sedang",
-  "warna_tebak": 2,
-  "warna_tanpa_dasar": 2
+  "confidence_motif": 0.3,
+  "warna_tebak": 3,
+  "warna_tanpa_dasar": 3
  }
 ]
